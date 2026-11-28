@@ -334,3 +334,4 @@
 - 11/27：懂球帝 5-5、baek's 3-4。週五（美東）懂球帝 13 人有賽：Bam 移 C、Braun 進 UTIL、Ware 坐板凳（Braun 每場價值 14.6 > Ware 9.8），Fox（Q）、White 坐。baek's AD 沒賽、板凳無人有賽 → 現在 Murray→Vassell（SAS 台北 11/28 10:30 前），補進先發。
 - 11/28 12:54：懂球帝 9-2；LeBron O 占 F 位、板凳沒人有賽 → Brooks（沒賽）→ Nic Claxton（CHI 09:00）補 F。baek's 2-6；Embiid O 進 IL、UTIL 空 → 空位簽 Kelly Oubre Jr.（IND 09:00）。
 - 11/28 更正（使用者抓到）：Reaves、Harper 已無傷標記仍在 IL → Add/Drop 會被鎖。改：LeBron（O）↔ Reaves 對調、放 Brooks、Harper 移出 IL；Claxton 取消。
+- 11/28 Oubre 在 Yahoo 掛 O（ESPN 沒列）→ 改簽 Moussa Diabaté（CHA 07:00）；備案 Sharpe、Tre Jones、Coulibaly。教訓：Yahoo 傷病標記比 ESPN 早，簽人前以 Yahoo 為準。
