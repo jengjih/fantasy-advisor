@@ -89,7 +89,7 @@
       "saved_ts": "2026-11-25T23:28+08:00",
       "week_monday": "2026-11-23"
     },
-    "updated_at": "2026-11-25 23:28",
+    "updated_at": "2026-11-29 00:55",
     "free_agents": {
       "names": [
         "Matisse Thybulle",
@@ -310,7 +310,13 @@
         ]
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-11-28",
+        "drop": "Dillon Brooks",
+        "add": "Nic Claxton"
+      }
+    ],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -338,11 +344,11 @@
       "Saddiq Bey",
       "DeMar DeRozan",
       "Anthony Davis",
-      "Joel Embiid",
-      "Keegan Murray"
+      "Devin Vassell"
     ],
     "il": [
-      "Kon Knueppel"
+      "Kon Knueppel",
+      "Joel Embiid"
     ],
     "matchup": {
       "week": 6,
@@ -402,7 +408,7 @@
       "saved_ts": "2026-11-25T23:28+08:00",
       "week_monday": "2026-11-23"
     },
-    "updated_at": "2026-11-25 23:28",
+    "updated_at": "2026-11-29 00:55",
     "free_agents": {
       "names": [
         "Devin Vassell",
@@ -596,13 +602,23 @@
         "drop": [
           "Mitchell Robinson"
         ]
+      },
+      {
+        "date": "2026-11-28",
+        "add": [
+          "Devin Vassell"
+        ],
+        "drop": [
+          "Keegan Murray",
+          "Joel Embiid"
+        ]
       }
     ],
     "planned_adds": [
       {
-        "day": "2026-11-27",
-        "drop": "Keegan Murray",
-        "add": "Devin Vassell"
+        "day": "2026-11-28",
+        "drop": "",
+        "add": "Kelly Oubre Jr."
       }
     ],
     "keep": [
