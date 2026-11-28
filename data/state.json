@@ -11,15 +11,14 @@
       "Toumani Camara",
       "Ayo Dosunmu",
       "Brandin Podziemski",
-      "LeBron James",
       "Christian Braun",
-      "Dillon Brooks",
-      "Kel'el Ware"
+      "Kel'el Ware",
+      "Austin Reaves",
+      "Dylan Harper"
     ],
     "il": [
       "Jalen Williams",
-      "Dylan Harper",
-      "Austin Reaves"
+      "LeBron James"
     ],
     "matchup": {
       "week": 6,
@@ -89,7 +88,7 @@
       "saved_ts": "2026-11-25T23:28+08:00",
       "week_monday": "2026-11-23"
     },
-    "updated_at": "2026-11-29 00:55",
+    "updated_at": "2026-11-29 01:01",
     "free_agents": {
       "names": [
         "Matisse Thybulle",
@@ -308,15 +307,20 @@
           "Josh Hart",
           "Sam Hauser"
         ]
-      }
-    ],
-    "planned_adds": [
+      },
       {
-        "day": "2026-11-28",
-        "drop": "Dillon Brooks",
-        "add": "Nic Claxton"
+        "date": "2026-11-28",
+        "add": [
+          "Austin Reaves",
+          "Dylan Harper"
+        ],
+        "drop": [
+          "Dillon Brooks",
+          "LeBron James"
+        ]
       }
     ],
+    "planned_adds": [],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",

@@ -333,3 +333,4 @@
 - 11/25 11:27（美東週二打完）：懂球帝 3-8（11 vs 13 場），本週約五五波；換 FA 名單內的人都沒有幫助（VanVleet 已被簽），不換。baek's 5-4 約 56–60%，週五 Murray→Vassell 照舊。
 - 11/27：懂球帝 5-5、baek's 3-4。週五（美東）懂球帝 13 人有賽：Bam 移 C、Braun 進 UTIL、Ware 坐板凳（Braun 每場價值 14.6 > Ware 9.8），Fox（Q）、White 坐。baek's AD 沒賽、板凳無人有賽 → 現在 Murray→Vassell（SAS 台北 11/28 10:30 前），補進先發。
 - 11/28 12:54：懂球帝 9-2；LeBron O 占 F 位、板凳沒人有賽 → Brooks（沒賽）→ Nic Claxton（CHI 09:00）補 F。baek's 2-6；Embiid O 進 IL、UTIL 空 → 空位簽 Kelly Oubre Jr.（IND 09:00）。
+- 11/28 更正（使用者抓到）：Reaves、Harper 已無傷標記仍在 IL → Add/Drop 會被鎖。改：LeBron（O）↔ Reaves 對調、放 Brooks、Harper 移出 IL；Claxton 取消。
