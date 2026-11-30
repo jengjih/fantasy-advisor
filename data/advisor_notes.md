@@ -345,3 +345,4 @@
   懂球帝各項排名（8 隊）：TO 2、FG%/PTS/BLK 3、REB/AST 6（弱點）；最弱：Fox、Ware、White、Camara。尚恩強 AST 1、REB/FG%/ST 2，弱 BLK 8、FT%/3PTM/TO 7 → 這週主攻 FT%、3PTM、BLK、TO。
   baek's 各項排名（12 隊）：3PTM 1、PTS/BLK 2、FT% 3；FG% 11、AST 10、ST 9（punt TO）。最弱 DeRozan、Pritchard、Oubre、Bey。
   長期：懂球帝補 REB/AST（Fox 掉價，可考慮交易換長人/控衛）；baek's 用串流位補 AST/ST，不必為 FG% 浪費 adds。
+- 11/30 Diabaté 被簽走 → baek's 空位改簽 Isaiah Jackson（約 96%，備案 Sharpe、Cam Johnson）。使用者質疑懂球帝對尚恩只有 4 成：重算 44%。原因：尚恩本週期望 39.8 場 vs 我 37（ESPN 賽程 12/3–12/5 每天只有 2–3 場，我們多數人只打 3 場）；他 REB、AST 強（我 0%／3%），FT%、TO 我穩贏，其餘 7 項五五波。
