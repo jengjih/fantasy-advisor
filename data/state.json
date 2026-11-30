@@ -8,87 +8,87 @@
       "De'Aaron Fox",
       "Derrick White",
       "Wendell Carter Jr.",
+      "Dylan Harper",
       "Toumani Camara",
       "Ayo Dosunmu",
       "Brandin Podziemski",
-      "Christian Braun",
-      "Kel'el Ware",
       "Austin Reaves",
-      "Dylan Harper"
+      "Kel'el Ware",
+      "Christian Braun"
     ],
     "il": [
       "Jalen Williams",
       "LeBron James"
     ],
     "matchup": {
-      "week": 6,
-      "opponent": "西瓜爸爸's Nice Team",
+      "week": 7,
+      "opponent": "尚恩·李文斯頓",
       "categories": [
         {
           "category": "FGM",
-          "mine": "45",
-          "opponent": "77"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "FG%",
-          "mine": ".446",
-          "opponent": ".414"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "FT%",
-          "mine": ".818",
-          "opponent": ".828"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "3PTM",
-          "mine": "20",
-          "opponent": "24"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "3PT%",
-          "mine": ".444",
-          "opponent": ".308"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "PTS",
-          "mine": "128",
-          "opponent": "226"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "REB",
-          "mine": "49",
-          "opponent": "68"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "AST",
-          "mine": "37",
-          "opponent": "53"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "ST",
-          "mine": "9",
-          "opponent": "12"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "BLK",
-          "mine": "5",
-          "opponent": "8"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "TO",
-          "mine": "11",
-          "opponent": "21"
+          "mine": "0",
+          "opponent": "0"
         }
       ],
-      "adds_used": 2,
+      "adds_used": 0,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "11-25 23:28",
-      "saved_ts": "2026-11-25T23:28+08:00",
-      "week_monday": "2026-11-23"
+      "saved_at": "11-30 18:39",
+      "saved_ts": "2026-11-30T18:39+08:00",
+      "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-11-29 01:01",
+    "updated_at": "2026-11-30 18:40",
     "free_agents": {
       "names": [
         "Matisse Thybulle",
@@ -108,26 +108,25 @@
       "saved_ts": "2026-11-23T00:07+08:00"
     },
     "opponent_roster": {
-      "opponent": "西瓜爸爸's Nice Team",
+      "opponent": "尚恩·李文斯頓",
       "roster": [
-        "Tyrese Maxey",
-        "Keyonte George",
-        "Anfernee Simons",
-        "OG Anunoby",
-        "Mario Hezonja",
-        "Kyshawn George",
-        "Isaiah Hartenstein",
-        "Karl-Anthony Towns",
-        "LaMelo Ball",
-        "Trey Murphy III",
-        "Scottie Barnes",
-        "Cooper Flagg",
-        "Naz Reid",
-        "Paul Reed",
-        "Jaren Jackson Jr."
+        "Luka Dončić",
+        "Cade Cunningham",
+        "Tyler Herro",
+        "Deni Avdija",
+        "Domantas Sabonis",
+        "Ace Bailey",
+        "Rudy Gobert",
+        "Zion Williamson",
+        "Payton Pritchard",
+        "Onyeka Okongwu",
+        "Dyson Daniels",
+        "Mikal Bridges",
+        "Peyton Watson",
+        "Evan Mobley"
       ],
-      "week_monday": "2026-11-23",
-      "saved_ts": "2026-11-23T23:36+08:00"
+      "week_monday": "2026-11-30",
+      "saved_ts": "2026-11-30T18:39+08:00"
     },
     "roster_log": [
       {
@@ -320,7 +319,13 @@
         ]
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-11-30",
+        "drop": "Kel'el Ware",
+        "add": "Dillon Brooks"
+      }
+    ],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -338,81 +343,82 @@
   "聯盟二": {
     "roster": [
       "Luka Dončić",
-      "Myles Turner",
       "Jabari Smith Jr.",
       "Payton Pritchard",
       "Ayo Dosunmu",
-      "LaMelo Ball",
       "Nickeil Alexander-Walker",
       "Kyshawn George",
       "Saddiq Bey",
       "DeMar DeRozan",
       "Anthony Davis",
-      "Devin Vassell"
+      "Joel Embiid",
+      "Devin Vassell",
+      "Kelly Oubre Jr."
     ],
     "il": [
       "Kon Knueppel",
-      "Joel Embiid"
+      "LaMelo Ball",
+      "Myles Turner"
     ],
     "matchup": {
-      "week": 6,
-      "opponent": "eric's Dazzling Team",
+      "week": 7,
+      "opponent": "溜馬三劍客",
       "categories": [
         {
           "category": "FG%",
-          "mine": ".473",
-          "opponent": ".463"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "FT%",
-          "mine": ".833",
-          "opponent": ".857"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "3PTM",
-          "mine": "28",
-          "opponent": "22"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "PTS",
-          "mine": "223",
-          "opponent": "202"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "REB",
-          "mine": "63",
-          "opponent": "59"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "AST",
-          "mine": "30",
-          "opponent": "50"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "ST",
-          "mine": "9",
-          "opponent": "7"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "BLK",
-          "mine": "5",
-          "opponent": "6"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "TO",
-          "mine": "21",
-          "opponent": "17"
+          "mine": "0",
+          "opponent": "0"
         }
       ],
       "adds_used": 0,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "11-25 23:28",
-      "saved_ts": "2026-11-25T23:28+08:00",
-      "week_monday": "2026-11-23"
+      "saved_at": "11-30 18:39",
+      "saved_ts": "2026-11-30T18:39+08:00",
+      "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-11-29 01:03",
+    "updated_at": "2026-11-30 18:40",
     "free_agents": {
       "names": [
         "Devin Vassell",
@@ -435,25 +441,24 @@
       "saved_ts": "2026-11-23T00:07+08:00"
     },
     "opponent_roster": {
-      "opponent": "eric's Dazzling Team",
+      "opponent": "溜馬三劍客",
       "roster": [
-        "Jalen Brunson",
-        "Dyson Daniels",
-        "Stephon Castle",
-        "Cooper Flagg",
-        "Paul Reed",
-        "LeBron James",
-        "Naz Reid",
-        "Kel'el Ware",
-        "Dejounte Murray",
-        "Tyler Herro",
-        "Jaime Jaquez Jr.",
-        "Lauri Markkanen",
-        "Mikal Bridges",
-        "Jaren Jackson Jr."
+        "Jared McCain",
+        "Trey Murphy III",
+        "Jaylen Wells",
+        "Kevin Durant",
+        "John Collins",
+        "Derik Queen",
+        "Alex Sarr",
+        "Onyeka Okongwu",
+        "Davion Mitchell",
+        "Pascal Siakam",
+        "Ty Jerome",
+        "Pelle Larsson",
+        "Ivica Zubac"
       ],
-      "week_monday": "2026-11-23",
-      "saved_ts": "2026-11-23T23:36+08:00"
+      "week_monday": "2026-11-30",
+      "saved_ts": "2026-11-30T18:39+08:00"
     },
     "roster_log": [
       {
@@ -620,7 +625,7 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-11-28",
+        "day": "2026-11-30",
         "drop": "",
         "add": "Moussa Diabaté"
       }

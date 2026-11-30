@@ -335,3 +335,9 @@
 - 11/28 12:54：懂球帝 9-2；LeBron O 占 F 位、板凳沒人有賽 → Brooks（沒賽）→ Nic Claxton（CHI 09:00）補 F。baek's 2-6；Embiid O 進 IL、UTIL 空 → 空位簽 Kelly Oubre Jr.（IND 09:00）。
 - 11/28 更正（使用者抓到）：Reaves、Harper 已無傷標記仍在 IL → Add/Drop 會被鎖。改：LeBron（O）↔ Reaves 對調、放 Brooks、Harper 移出 IL；Claxton 取消。
 - 11/28 Oubre 在 Yahoo 掛 O（ESPN 沒列）→ 改簽 Moussa Diabaté（CHA 07:00）；備案 Sharpe、Tre Jones、Coulibaly。教訓：Yahoo 傷病標記比 ESPN 早，簽人前以 Yahoo 為準。
+
+## 第 7 週（11/30–12/6）
+- 戰績：懂球帝 43-22-1 第 1（杜小帥＝原 Sun 42-22-2），尚恩 28-35-3 第 5；baek's 28-25-1 第 6，伊古達拉 18-33-3 第 11。
+- 懂球帝 **vs 宿敵尚恩**（Luka、Cade O、Herro、Avdija Q、Sabonis、Gobert、Zion O、Pritchard、Okongwu、Mobley O…）。不換約 37%，Ware→Dillon Brooks 約 42%（備案 Vassell、Cam Johnson）。偏輸、勝負接近，不保證。
+- baek's vs 溜馬三劍客：Ball、Turner O 進 IL，名單空一格 → 簽 Moussa Diabaté（87%→95%，備案 Isaiah Jackson）。
+- FA 名單是 11/23 的，簽不到就換備案。
