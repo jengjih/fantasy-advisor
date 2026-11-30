@@ -341,3 +341,7 @@
 - 懂球帝 **vs 宿敵尚恩**（Luka、Cade O、Herro、Avdija Q、Sabonis、Gobert、Zion O、Pritchard、Okongwu、Mobley O…）。不換約 37%，Ware→Dillon Brooks 約 42%（備案 Vassell、Cam Johnson）。偏輸、勝負接近，不保證。
 - baek's vs 溜馬三劍客：Ball、Turner O 進 IL，名單空一格 → 簽 Moussa Diabaté（87%→95%，備案 Isaiah Jackson）。
 - FA 名單是 11/23 的，簽不到就換備案。
+- 11/30 整體評價（季末模擬 2000 次，其他隊陣容是 11 月中舊資料）：懂球帝 季後賽 100%、冠軍約 22%、贏尚恩 97%；baek's 季後賽 100%、冠軍約 19%（安國 59% 最強）、贏伊古達拉 100%。
+  懂球帝各項排名（8 隊）：TO 2、FG%/PTS/BLK 3、REB/AST 6（弱點）；最弱：Fox、Ware、White、Camara。尚恩強 AST 1、REB/FG%/ST 2，弱 BLK 8、FT%/3PTM/TO 7 → 這週主攻 FT%、3PTM、BLK、TO。
+  baek's 各項排名（12 隊）：3PTM 1、PTS/BLK 2、FT% 3；FG% 11、AST 10、ST 9（punt TO）。最弱 DeRozan、Pritchard、Oubre、Bey。
+  長期：懂球帝補 REB/AST（Fox 掉價，可考慮交易換長人/控衛）；baek's 用串流位補 AST/ST，不必為 FG% 浪費 adds。

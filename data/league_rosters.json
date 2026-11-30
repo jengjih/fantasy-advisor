@@ -57,12 +57,11 @@
     "Toumani Camara",
     "Ayo Dosunmu",
     "Brandin Podziemski",
-    "LeBron James",
-    "Santi Aldama",
-    "Julian Reese",
+    "Austin Reaves",
+    "Kel'el Ware",
+    "Christian Braun",
     "Jalen Williams",
-    "Cason Wallace",
-    "Austin Reaves"
+    "LeBron James"
    ],
    "永吉路懂球帝": [
     "De'Anthony Melton",
@@ -84,21 +83,21 @@
     "Paolo Banchero"
    ],
    "尚恩·李文斯頓": [
-    "James Harden",
     "Luka Dončić",
-    "Coby White",
-    "Kon Knueppel",
-    "Deni Avdija",
-    "Dyson Daniels",
-    "Domantas Sabonis",
-    "Rudy Gobert",
-    "Onyeka Okongwu",
-    "Mikal Bridges",
-    "Payton Pritchard",
-    "Zion Williamson",
-    "Tyler Herro",
     "Cade Cunningham",
-    "Peyton Watson"
+    "Tyler Herro",
+    "Deni Avdija",
+    "Domantas Sabonis",
+    "Ace Bailey",
+    "Rudy Gobert",
+    "Zion Williamson",
+    "Payton Pritchard",
+    "Onyeka Okongwu",
+    "Dyson Daniels",
+    "Mikal Bridges",
+    "Peyton Watson",
+    "Evan Mobley",
+    "Kon Knueppel"
    ],
    "Justin's Ingenious Team": [
     "Fred VanVleet",
@@ -212,7 +211,7 @@
    "19": "桐生一馬"
   },
   "standings_note": "11/9 Yahoo（第 3 週結束；Sun 改名「傳奇lue教練」）",
-  "sim_from": "2026-11-16",
+  "sim_from": "2026-11-30",
   "fixed_results": {}
  },
  "聯盟二": {
@@ -283,19 +282,20 @@
   "rosters": {
    "LeSunshine": [
     "Luka Dončić",
-    "Myles Turner",
     "Jabari Smith Jr.",
     "Payton Pritchard",
     "Ayo Dosunmu",
-    "LaMelo Ball",
     "Nickeil Alexander-Walker",
     "Kyshawn George",
     "Saddiq Bey",
     "DeMar DeRozan",
     "Anthony Davis",
-    "Santi Aldama",
+    "Joel Embiid",
+    "Devin Vassell",
+    "Kelly Oubre Jr.",
     "Kon Knueppel",
-    "Joel Embiid"
+    "LaMelo Ball",
+    "Myles Turner"
    ],
    "LALA好": [
     "Ja Morant",
@@ -501,7 +501,7 @@
    "20": "火箭發射"
   },
   "standings_note": "11/9 Yahoo（第 3 週結束）",
-  "sim_from": "2026-11-16",
+  "sim_from": "2026-11-30",
   "fixed_results": {}
  }
 }
