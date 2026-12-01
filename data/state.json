@@ -26,69 +26,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "25",
+          "opponent": "38"
         },
         {
           "category": "FG%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".385",
+          "opponent": ".528"
         },
         {
           "category": "FT%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "1.000",
+          "opponent": ".762"
         },
         {
           "category": "3PTM",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "8",
+          "opponent": "10"
         },
         {
           "category": "3PT%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".308",
+          "opponent": ".417"
         },
         {
           "category": "PTS",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "67",
+          "opponent": "102"
         },
         {
           "category": "REB",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "16",
+          "opponent": "25"
         },
         {
           "category": "AST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "22",
+          "opponent": "24"
         },
         {
           "category": "ST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "3",
+          "opponent": "4"
         },
         {
           "category": "BLK",
-          "mine": "0",
+          "mine": "3",
           "opponent": "0"
         },
         {
           "category": "TO",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "5",
+          "opponent": "15"
         }
       ],
       "adds_used": 0,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "11-30 18:39",
-      "saved_ts": "2026-11-30T18:39+08:00",
+      "saved_at": "12-01 22:07",
+      "saved_ts": "2026-12-01T22:07+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-11-30 18:40",
+    "updated_at": "2026-12-01 22:07",
     "free_agents": {
       "names": [
         "Matisse Thybulle",
@@ -321,7 +321,7 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-11-30",
+        "day": "2026-12-01",
         "drop": "Kel'el Ware",
         "add": "Dillon Brooks"
       }
@@ -366,59 +366,59 @@
       "categories": [
         {
           "category": "FG%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".433",
+          "opponent": ".681"
         },
         {
           "category": "FT%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".958",
+          "opponent": ".727"
         },
         {
           "category": "3PTM",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "16",
+          "opponent": "12"
         },
         {
           "category": "PTS",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "123",
+          "opponent": "84"
         },
         {
           "category": "REB",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "34",
+          "opponent": "20"
         },
         {
           "category": "AST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "34",
+          "opponent": "5"
         },
         {
           "category": "ST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "10",
+          "opponent": "3"
         },
         {
           "category": "BLK",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "5",
+          "opponent": "2"
         },
         {
           "category": "TO",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "12",
+          "opponent": "11"
         }
       ],
       "adds_used": 0,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "11-30 18:39",
-      "saved_ts": "2026-11-30T18:39+08:00",
+      "saved_at": "12-01 22:07",
+      "saved_ts": "2026-12-01T22:07+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-11-30 23:06",
+    "updated_at": "2026-12-01 22:07",
     "free_agents": {
       "names": [
         "Devin Vassell",
