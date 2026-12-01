@@ -350,3 +350,7 @@
 - 12/1 10:06（美東週一打完）：懂球帝 3-8（場次 7 vs 6，命中率 .385 差），不換 31%、Ware→Brooks 44%（放 Fox 再簽 Gillespie 可到 49%，但 Fox 不為一週放掉）。baek's 7-2，約 100%，不換。
 - 12/1 使用者：Ware 最近很好（近 4 場 20/11、30/13、7/7、13/14）→ 保留 Ware、放進 keep。LeBron 已回陣容、Braun（Q）進 IL。改 **Fox→Brooks**（不換 48% → 57%；White→Brooks 56%、Camara→Brooks 43%）。Fox 近 6 場平均約 9 分、命中率差、3 失誤，SAS 有 Harper 分走球權，長期也是隊上最低價值。
 - 12/1 使用者：Braun 不要丟 → 加進 keep。
+- 12/1 全員近 5 場（ESPN box score，括號為季平均得分）：
+  懂球帝 🔥 Wemby 38.2 分 14 板 3.4 阻、Dosunmu 23.8（60%）、Ware 15.8/9.6/2 阻、LeBron 22.4（59%）、Braun 17.2（62%）；🥶 Fox 9.2（36%、三分 1/17）、Camara 9.0（33%）、White 11.8（37%）。Brooks 14.2（43%）。
+  baek's 🔥 Dosunmu、AD 27/11、Embiid 25.8/9.8、Oubre 15.8；🥶 Bey 9.8（25%、三分 4/34）、DeRozan 8.8（20 分鐘）、Pritchard 11（34%）、Luka 29.6（42%，仍是核心）。
+  下一個串流位候選：懂球帝 Camara、White（若持續冷）；baek's Bey、DeRozan。
