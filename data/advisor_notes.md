@@ -355,3 +355,4 @@
   baek's 🔥 Dosunmu、AD 27/11、Embiid 25.8/9.8、Oubre 15.8；🥶 Bey 9.8（25%、三分 4/34）、DeRozan 8.8（20 分鐘）、Pritchard 11（34%）、Luka 29.6（42%，仍是核心）。
   下一個串流位候選：懂球帝 Camara、White（若持續冷）；baek's Bey、DeRozan。
 - 12/1 10:51 新 FA 截圖後重算 Fox→X：Brooks、Hachimura、Brook Lopez 都 59%；改簽 **Brook Lopez**（長期值 13.1 最高、FG% .516、0.9 阻，補尚恩弱項 BLK）。備案 Hachimura → Brooks。
+- 12/1 使用者提議用空的 IL 格：Harper（Q 髖傷，SAS 本週只剩 12/2、12/4）進 IL → 空位簽 Brooks；加上 Fox→Lopez：57% → 68%。Harper 回來時要放一個串流位（Brooks 或 Lopez）。
