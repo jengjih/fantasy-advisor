@@ -354,3 +354,4 @@
   懂球帝 🔥 Wemby 38.2 分 14 板 3.4 阻、Dosunmu 23.8（60%）、Ware 15.8/9.6/2 阻、LeBron 22.4（59%）、Braun 17.2（62%）；🥶 Fox 9.2（36%、三分 1/17）、Camara 9.0（33%）、White 11.8（37%）。Brooks 14.2（43%）。
   baek's 🔥 Dosunmu、AD 27/11、Embiid 25.8/9.8、Oubre 15.8；🥶 Bey 9.8（25%、三分 4/34）、DeRozan 8.8（20 分鐘）、Pritchard 11（34%）、Luka 29.6（42%，仍是核心）。
   下一個串流位候選：懂球帝 Camara、White（若持續冷）；baek's Bey、DeRozan。
+- 12/1 10:51 新 FA 截圖後重算 Fox→X：Brooks、Hachimura、Brook Lopez 都 59%；改簽 **Brook Lopez**（長期值 13.1 最高、FG% .516、0.9 阻，補尚恩弱項 BLK）。備案 Hachimura → Brooks。

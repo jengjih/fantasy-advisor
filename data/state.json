@@ -88,24 +88,33 @@
       "saved_ts": "2026-12-01T22:07+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-01 22:12",
+    "updated_at": "2026-12-01 22:52",
     "free_agents": {
       "names": [
-        "Matisse Thybulle",
-        "Nic Claxton",
-        "Fred VanVleet",
-        "Miles McBride",
-        "Collin Gillespie",
+        "Brook Lopez",
+        "Grayson Allen",
+        "Tristan da Silva",
         "Cameron Johnson",
-        "Zach Edey",
-        "Day'Ron Sharpe",
-        "Kel'el Ware",
-        "Dillon Brooks",
         "Jaylen Wells",
+        "Jordan Poole",
+        "Ja'Kobe Walter",
+        "Rui Hachimura",
+        "Daniel Gafford",
         "Devin Vassell",
-        "Rui Hachimura"
+        "Derrick Jones Jr.",
+        "Jalen Suggs",
+        "Collin Gillespie",
+        "Reed Sheppard",
+        "Dillon Brooks",
+        "Kris Dunn",
+        "Collin Murray-Boyles",
+        "Lindy Black",
+        "Nic Claxton",
+        "Keegan Murray",
+        "Danny Wolf",
+        "Kelly Oubre Jr."
       ],
-      "saved_ts": "2026-11-23T00:07+08:00"
+      "saved_ts": "2026-12-01T22:51+08:00"
     },
     "opponent_roster": {
       "opponent": "尚恩·李文斯頓",
@@ -323,7 +332,7 @@
       {
         "day": "2026-12-01",
         "drop": "De'Aaron Fox",
-        "add": "Dillon Brooks"
+        "add": "Brook Lopez"
       }
     ],
     "keep": [
