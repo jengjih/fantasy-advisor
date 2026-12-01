@@ -14,11 +14,11 @@
       "Brandin Podziemski",
       "Austin Reaves",
       "Kel'el Ware",
-      "Christian Braun"
+      "LeBron James"
     ],
     "il": [
       "Jalen Williams",
-      "LeBron James"
+      "Christian Braun"
     ],
     "matchup": {
       "week": 7,
@@ -88,7 +88,7 @@
       "saved_ts": "2026-12-01T22:07+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-01 22:07",
+    "updated_at": "2026-12-01 22:12",
     "free_agents": {
       "names": [
         "Matisse Thybulle",
@@ -322,7 +322,7 @@
     "planned_adds": [
       {
         "day": "2026-12-01",
-        "drop": "Kel'el Ware",
+        "drop": "De'Aaron Fox",
         "add": "Dillon Brooks"
       }
     ],
@@ -331,7 +331,8 @@
       "Brandin Podziemski",
       "Dylan Harper",
       "Toumani Camara",
-      "Wendell Carter Jr."
+      "Wendell Carter Jr.",
+      "Kel'el Ware"
     ],
     "stream_slots": [
       "Ayo Dosunmu"

@@ -348,3 +348,4 @@
 - 11/30 Diabaté 被簽走 → baek's 空位改簽 Isaiah Jackson（約 96%，備案 Sharpe、Cam Johnson）。使用者質疑懂球帝對尚恩只有 4 成：重算 44%。原因：尚恩本週期望 39.8 場 vs 我 37（ESPN 賽程 12/3–12/5 每天只有 2–3 場，我們多數人只打 3 場）；他 REB、AST 強（我 0%／3%），FT%、TO 我穩贏，其餘 7 項五五波。
 - 11/30 LaMelo 改 Q → baek's 只能 O 放 IL，要移出；用原本的空位放 LaMelo，取消簽 Isaiah Jackson（若已簽，就放 Jackson）。
 - 12/1 10:06（美東週一打完）：懂球帝 3-8（場次 7 vs 6，命中率 .385 差），不換 31%、Ware→Brooks 44%（放 Fox 再簽 Gillespie 可到 49%，但 Fox 不為一週放掉）。baek's 7-2，約 100%，不換。
+- 12/1 使用者：Ware 最近很好（近 4 場 20/11、30/13、7/7、13/14）→ 保留 Ware、放進 keep。LeBron 已回陣容、Braun（Q）進 IL。改 **Fox→Brooks**（不換 48% → 57%；White→Brooks 56%、Camara→Brooks 43%）。Fox 近 6 場平均約 9 分、命中率差、3 失誤，SAS 有 Harper 分走球權，長期也是隊上最低價值。
