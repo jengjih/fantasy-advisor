@@ -356,3 +356,4 @@
   下一個串流位候選：懂球帝 Camara、White（若持續冷）；baek's Bey、DeRozan。
 - 12/1 10:51 新 FA 截圖後重算 Fox→X：Brooks、Hachimura、Brook Lopez 都 59%；改簽 **Brook Lopez**（長期值 13.1 最高、FG% .516、0.9 阻，補尚恩弱項 BLK）。備案 Hachimura → Brooks。
 - 12/1 使用者提議用空的 IL 格：Harper（Q 髖傷，SAS 本週只剩 12/2、12/4）進 IL → 空位簽 Brooks；加上 Fox→Lopez：57% → 68%。Harper 回來時要放一個串流位（Brooks 或 Lopez）。
+- 12/1 第二個空位（Harper 進 IL）用新 FA 名單全部試算：Brooks 68%、Hachimura 67%、Gillespie 66%、Wells 65% → Brooks 最好（已確認）。檢查清單寫進 docs/使用者需求與工作流程.md。
