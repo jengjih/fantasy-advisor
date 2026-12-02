@@ -359,3 +359,6 @@
 - 12/1 第二個空位（Harper 進 IL）用新 FA 名單全部試算：Brooks 68%、Hachimura 67%、Gillespie 66%、Wells 65% → Brooks 最好（已確認）。檢查清單寫進 docs/使用者需求與工作流程.md。
 - 12/1 baek's：LaMelo 又 O 回 IL，UTIL 空、名單 12 人 → 用新 FA 名單全部試算，簽 **Jalen Suggs**（長期 12.3 最高、補 AST/ST 弱項；本週已 99%）。備案 Duncan Robinson、Gillespie。DeRozan 是 Q 不能進 IL（baek's 只收 O）。
 - 12/2 11:16：懂球帝 7-4 領先尚恩（FG%、REB、ST、BLK 輸）。Harper 已健康 → 放 Brooks、Harper 回陣容（55%→58%）；放 WCJ 61%、放 Podz 68% 但都是長期戰力不放。美東週三 11 人有賽，White 坐板凳。baek's 5-4（FG% .410 輸、3PTM/PTS/REB 落後一點），AD 沒賽但 Vassell 不能打 C，不用動。
+- 12/2 更正（使用者：Brooks 打得很好、同步要每次評價）：美東 12/1 Brooks 25 分（10-14）、Camara 26（6 三分）、Podz 21、LeBron 20（9-12）、Brunson 27（13-30）；差：Dosunmu 6（3-14）、Bam 8、Lopez 6（15 分鐘）、Booker 13（5-16）。尚恩：Avdija 20/15/7、Bailey 26、Bridges 22、Daniels 0 分。
+  Harper 回陣容要放誰：放 Brooks 56%（=不動）、**放 Lopez 58%**、放 White 59%（核心不放）、放 Camara 50% → 改放 Lopez，Brooks 加進 keep。本週約 56–58%，FG% 15%、BLK 30–40% 偏輸，3PT% 75%、FGM/PTS 約 7 成。
+  baek's 5-4：Oubre 17、Jabari 14（4-7）、Embiid 14/11/9 好；NAW 5-15、Dosunmu 3-14 差；溜馬 Siakam 38 分（17-23）、Durant 23/9 助。剩餘場次我多，模型約 9 成以上，只 TO 會輸，FG% 落後大。
