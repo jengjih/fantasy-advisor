@@ -362,3 +362,4 @@
 - 12/2 更正（使用者：Brooks 打得很好、同步要每次評價）：美東 12/1 Brooks 25 分（10-14）、Camara 26（6 三分）、Podz 21、LeBron 20（9-12）、Brunson 27（13-30）；差：Dosunmu 6（3-14）、Bam 8、Lopez 6（15 分鐘）、Booker 13（5-16）。尚恩：Avdija 20/15/7、Bailey 26、Bridges 22、Daniels 0 分。
   Harper 回陣容要放誰：放 Brooks 56%（=不動）、**放 Lopez 58%**、放 White 59%（核心不放）、放 Camara 50% → 改放 Lopez，Brooks 加進 keep。本週約 56–58%，FG% 15%、BLK 30–40% 偏輸，3PT% 75%、FGM/PTS 約 7 成。
   baek's 5-4：Oubre 17、Jabari 14（4-7）、Embiid 14/11/9 好；NAW 5-15、Dosunmu 3-14 差；溜馬 Siakam 38 分（17-23）、Durant 23/9 助。剩餘場次我多，模型約 9 成以上，只 TO 會輸，FG% 落後大。
+- 12/2 使用者：「為什麼永遠要我提醒誰打得好？」→ 新增 recent.py（近況工具），寫進 CLAUDE.md 第 8 條與 /同步 第 5、9 步：建議放人前必跑、沒截圖也要評價。Brooks 從 keep 拿掉（使用者沒要求加）。
