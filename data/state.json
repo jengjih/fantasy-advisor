@@ -1,24 +1,25 @@
 {
   "聯盟一": {
     "roster": [
-      "Victor Wembanyama",
       "Jalen Brunson",
+      "Ayo Dosunmu",
       "Devin Booker",
-      "Bam Adebayo",
-      "De'Aaron Fox",
+      "Austin Reaves",
+      "Dillon Brooks",
+      "LeBron James",
+      "Kel'el Ware",
+      "Victor Wembanyama",
       "Derrick White",
       "Wendell Carter Jr.",
-      "Dylan Harper",
-      "Toumani Camara",
-      "Ayo Dosunmu",
+      "Brook Lopez",
       "Brandin Podziemski",
-      "Austin Reaves",
-      "Kel'el Ware",
-      "LeBron James"
+      "Toumani Camara",
+      "Bam Adebayo"
     ],
     "il": [
-      "Jalen Williams",
-      "Christian Braun"
+      "Dylan Harper",
+      "Christian Braun",
+      "Jalen Williams"
     ],
     "matchup": {
       "week": 7,
@@ -26,69 +27,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "25",
-          "opponent": "38"
+          "mine": "86",
+          "opponent": "81"
         },
         {
           "category": "FG%",
-          "mine": ".385",
-          "opponent": ".528"
+          "mine": ".443",
+          "opponent": ".529"
         },
         {
           "category": "FT%",
-          "mine": "1.000",
-          "opponent": ".762"
+          "mine": ".769",
+          "opponent": ".720"
         },
         {
           "category": "3PTM",
-          "mine": "8",
-          "opponent": "10"
+          "mine": "27",
+          "opponent": "17"
         },
         {
           "category": "3PT%",
-          "mine": ".308",
-          "opponent": ".417"
+          "mine": ".355",
+          "opponent": ".321"
         },
         {
           "category": "PTS",
-          "mine": "67",
-          "opponent": "102"
+          "mine": "219",
+          "opponent": "215"
         },
         {
           "category": "REB",
-          "mine": "16",
-          "opponent": "25"
+          "mine": "58",
+          "opponent": "83"
         },
         {
           "category": "AST",
-          "mine": "22",
-          "opponent": "24"
+          "mine": "53",
+          "opponent": "51"
         },
         {
           "category": "ST",
-          "mine": "3",
-          "opponent": "4"
+          "mine": "8",
+          "opponent": "12"
         },
         {
           "category": "BLK",
-          "mine": "3",
-          "opponent": "0"
+          "mine": "4",
+          "opponent": "7"
         },
         {
           "category": "TO",
-          "mine": "5",
-          "opponent": "15"
+          "mine": "22",
+          "opponent": "29"
         }
       ],
-      "adds_used": 0,
+      "adds_used": 2,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-01 22:07",
-      "saved_ts": "2026-12-01T22:07+08:00",
+      "saved_at": "12-02 23:17",
+      "saved_ts": "2026-12-02T23:17+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-01 22:55",
+    "updated_at": "2026-12-02 23:18",
     "free_agents": {
       "names": [
         "Brook Lopez",
@@ -330,16 +331,11 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-12-01",
-        "drop": "De'Aaron Fox",
-        "add": "Brook Lopez"
-      },
-      {
-        "day": "2026-12-01",
-        "drop": "",
-        "add": "Dillon Brooks",
-        "title": "Harper（Q）移進 IL → 空位簽 Dillon Brooks",
-        "note": "步驟：① 點 Harper 的位置圓圈，移到空的 IL 格 ② 簽 Brooks，不用放人。"
+        "day": "2026-12-02",
+        "drop": "Dillon Brooks",
+        "add": "",
+        "title": "放 Dillon Brooks → Harper 移出 IL 回先發",
+        "note": "Harper 已無傷標記，留在 IL 會卡住。"
       }
     ],
     "keep": [
@@ -356,22 +352,28 @@
     ],
     "sit_first": [],
     "plan_only": true,
-    "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）"
+    "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）",
+    "bench_today": {
+      "2026-12-02": [
+        "Derrick White"
+      ]
+    }
   },
   "聯盟二": {
     "roster": [
-      "Luka Dončić",
-      "Jabari Smith Jr.",
-      "Payton Pritchard",
       "Ayo Dosunmu",
       "Nickeil Alexander-Walker",
-      "Kyshawn George",
-      "Saddiq Bey",
+      "Luka Dončić",
       "DeMar DeRozan",
+      "Kelly Oubre Jr.",
+      "Saddiq Bey",
       "Anthony Davis",
       "Joel Embiid",
+      "Payton Pritchard",
+      "Jalen Suggs",
+      "Jabari Smith Jr.",
       "Devin Vassell",
-      "Kelly Oubre Jr."
+      "Kyshawn George"
     ],
     "il": [
       "Kon Knueppel",
@@ -384,59 +386,59 @@
       "categories": [
         {
           "category": "FG%",
-          "mine": ".433",
-          "opponent": ".681"
+          "mine": ".410",
+          "opponent": ".594"
         },
         {
           "category": "FT%",
-          "mine": ".958",
-          "opponent": ".727"
+          "mine": ".930",
+          "opponent": ".730"
         },
         {
           "category": "3PTM",
-          "mine": "16",
-          "opponent": "12"
+          "mine": "23",
+          "opponent": "25"
         },
         {
           "category": "PTS",
-          "mine": "123",
-          "opponent": "84"
+          "mine": "191",
+          "opponent": "210"
         },
         {
           "category": "REB",
-          "mine": "34",
-          "opponent": "20"
+          "mine": "59",
+          "opponent": "61"
         },
         {
           "category": "AST",
-          "mine": "34",
-          "opponent": "5"
+          "mine": "48",
+          "opponent": "40"
         },
         {
           "category": "ST",
-          "mine": "10",
-          "opponent": "3"
+          "mine": "13",
+          "opponent": "10"
         },
         {
           "category": "BLK",
-          "mine": "5",
-          "opponent": "2"
+          "mine": "10",
+          "opponent": "6"
         },
         {
           "category": "TO",
-          "mine": "12",
-          "opponent": "11"
+          "mine": "17",
+          "opponent": "25"
         }
       ],
-      "adds_used": 0,
+      "adds_used": 1,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-01 22:07",
-      "saved_ts": "2026-12-01T22:07+08:00",
+      "saved_at": "12-02 23:17",
+      "saved_ts": "2026-12-02T23:17+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-01 23:01",
+    "updated_at": "2026-12-02 23:18",
     "free_agents": {
       "names": [
         "Duncan Robinson",
@@ -666,13 +668,7 @@
         "drop": []
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-01",
-        "drop": "",
-        "add": "Jalen Suggs"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",
