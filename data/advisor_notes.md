@@ -367,3 +367,4 @@
   美東 12/2：Harper 31（13-19）、Booker 31、Wemby 34/11、Brooks 20（9-14）、Ware 18/13/3 抄、White 18（4 三分）好；Brunson 13（6-18）、Dosunmu 10（4-13）差。尚恩 Luka 45/12/11/5 抄、Sabonis 21/11、Zion 18/5 阻。
   計劃：**Brooks（只剩週日 1 場）→ Jrue Holiday（POR 週四、週六）**，約 60%；Holiday 不是 FA 就簽 Meleek Thomas（CLE 四、日）。台北 12/4 11:00 前。Ware 火熱（近 5 場 17.6/11.6）不放；WCJ、Camara 在 keep。
   baek's 4-4（贏 FT%、AST、ST、TO；3PTM 平；輸 FG%、PTS、REB、BLK），剩 12.8 場、模型約 98%；週六 Oubre→Duncan Robinson、週日→Gillespie（100%）。DeRozan 🥶 近 5 場 7 分。
+- 12/3 Holiday 被簽走；使用者問多串流 → 串流位接力：Brooks→Meleek Thomas（四）→Devin Vassell（五）→Cam Spencer（六）→週日放 Spencer、Braun（已無傷）移出 IL。約 48%→74%（只換 Meleek 59%）。共再用 3 adds（6/8）。Spencer FA 狀態未確認，備案 Jaylen Wells（MEM）／John Collins（DET）。
