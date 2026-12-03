@@ -363,3 +363,7 @@
   Harper 回陣容要放誰：放 Brooks 56%（=不動）、**放 Lopez 58%**、放 White 59%（核心不放）、放 Camara 50% → 改放 Lopez，Brooks 加進 keep。本週約 56–58%，FG% 15%、BLK 30–40% 偏輸，3PT% 75%、FGM/PTS 約 7 成。
   baek's 5-4：Oubre 17、Jabari 14（4-7）、Embiid 14/11/9 好；NAW 5-15、Dosunmu 3-14 差；溜馬 Siakam 38 分（17-23）、Durant 23/9 助。剩餘場次我多，模型約 9 成以上，只 TO 會輸，FG% 落後大。
 - 12/2 使用者：「為什麼永遠要我提醒誰打得好？」→ 新增 recent.py（近況工具），寫進 CLAUDE.md 第 8 條與 /同步 第 5、9 步：建議放人前必跑、沒截圖也要評價。Brooks 從 keep 拿掉（使用者沒要求加）。
+- 12/3 06:08 同步（美東週三打完）：懂球帝 6-5 領先尚恩（贏 FGM、FT%、3PTM、3PT% .325/.324、PTS、TO；輸 FG%、REB、AST、ST、BLK）。剩餘場次 我 13.8 vs 他 17 → 不換約 48%。
+  美東 12/2：Harper 31（13-19）、Booker 31、Wemby 34/11、Brooks 20（9-14）、Ware 18/13/3 抄、White 18（4 三分）好；Brunson 13（6-18）、Dosunmu 10（4-13）差。尚恩 Luka 45/12/11/5 抄、Sabonis 21/11、Zion 18/5 阻。
+  計劃：**Brooks（只剩週日 1 場）→ Jrue Holiday（POR 週四、週六）**，約 60%；Holiday 不是 FA 就簽 Meleek Thomas（CLE 四、日）。台北 12/4 11:00 前。Ware 火熱（近 5 場 17.6/11.6）不放；WCJ、Camara 在 keep。
+  baek's 4-4（贏 FT%、AST、ST、TO；3PTM 平；輸 FG%、PTS、REB、BLK），剩 12.8 場、模型約 98%；週六 Oubre→Duncan Robinson、週日→Gillespie（100%）。DeRozan 🥶 近 5 場 7 分。

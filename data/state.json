@@ -4,20 +4,19 @@
       "Jalen Brunson",
       "Ayo Dosunmu",
       "Devin Booker",
-      "Austin Reaves",
+      "Toumani Camara",
       "Dillon Brooks",
       "LeBron James",
-      "Kel'el Ware",
       "Victor Wembanyama",
-      "Derrick White",
+      "Bam Adebayo",
       "Wendell Carter Jr.",
-      "Brook Lopez",
-      "Brandin Podziemski",
-      "Toumani Camara",
-      "Bam Adebayo"
+      "Dylan Harper",
+      "Austin Reaves",
+      "Kel'el Ware",
+      "Derrick White",
+      "Brandin Podziemski"
     ],
     "il": [
-      "Dylan Harper",
       "Christian Braun",
       "Jalen Williams"
     ],
@@ -27,69 +26,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "86",
-          "opponent": "81"
+          "mine": "156",
+          "opponent": "142"
         },
         {
           "category": "FG%",
-          "mine": ".443",
-          "opponent": ".529"
+          "mine": ".471",
+          "opponent": ".524"
         },
         {
           "category": "FT%",
-          "mine": ".769",
-          "opponent": ".720"
+          "mine": ".788",
+          "opponent": ".678"
         },
         {
           "category": "3PTM",
-          "mine": "27",
-          "opponent": "17"
+          "mine": "38",
+          "opponent": "34"
         },
         {
           "category": "3PT%",
-          "mine": ".355",
-          "opponent": ".321"
+          "mine": ".325",
+          "opponent": ".324"
         },
         {
           "category": "PTS",
-          "mine": "219",
-          "opponent": "215"
+          "mine": "402",
+          "opponent": "377"
         },
         {
           "category": "REB",
-          "mine": "58",
-          "opponent": "83"
+          "mine": "112",
+          "opponent": "132"
         },
         {
           "category": "AST",
-          "mine": "53",
-          "opponent": "51"
+          "mine": "87",
+          "opponent": "94"
         },
         {
           "category": "ST",
-          "mine": "8",
-          "opponent": "12"
+          "mine": "18",
+          "opponent": "24"
         },
         {
           "category": "BLK",
-          "mine": "4",
-          "opponent": "7"
+          "mine": "9",
+          "opponent": "16"
         },
         {
           "category": "TO",
-          "mine": "22",
-          "opponent": "29"
+          "mine": "39",
+          "opponent": "53"
         }
       ],
-      "adds_used": 2,
+      "adds_used": 3,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-02 23:17",
-      "saved_ts": "2026-12-02T23:17+08:00",
+      "saved_at": "12-03 18:09",
+      "saved_ts": "2026-12-03T18:09+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-02 23:21",
+    "updated_at": "2026-12-03 18:11",
     "free_agents": {
       "names": [
         "Brook Lopez",
@@ -331,11 +330,10 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-12-02",
-        "drop": "Brook Lopez",
-        "add": "Dylan Harper",
-        "title": "放 Brook Lopez → Harper 移出 IL 回陣容",
-        "note": "Brooks 留著（12/1 投 14 中 10 拿 25 分）。"
+        "day": "2026-12-03",
+        "drop": "Dillon Brooks",
+        "add": "Jrue Holiday",
+        "note": "Brooks 只剩週日 1 場；Holiday 週四、週六 2 場。Holiday 若不是 FA，改簽 Meleek Thomas（CLE 四、日）。"
       }
     ],
     "keep": [
@@ -382,59 +380,59 @@
       "categories": [
         {
           "category": "FG%",
-          "mine": ".410",
-          "opponent": ".594"
+          "mine": ".421",
+          "opponent": ".551"
         },
         {
           "category": "FT%",
-          "mine": ".930",
-          "opponent": ".730"
+          "mine": ".886",
+          "opponent": ".762"
         },
         {
           "category": "3PTM",
-          "mine": "23",
-          "opponent": "25"
+          "mine": "37",
+          "opponent": "37"
         },
         {
           "category": "PTS",
-          "mine": "191",
-          "opponent": "210"
+          "mine": "315",
+          "opponent": "343"
         },
         {
           "category": "REB",
-          "mine": "59",
-          "opponent": "61"
+          "mine": "88",
+          "opponent": "107"
         },
         {
           "category": "AST",
-          "mine": "48",
-          "opponent": "40"
+          "mine": "78",
+          "opponent": "60"
         },
         {
           "category": "ST",
-          "mine": "13",
-          "opponent": "10"
+          "mine": "27",
+          "opponent": "19"
         },
         {
           "category": "BLK",
-          "mine": "10",
-          "opponent": "6"
+          "mine": "13",
+          "opponent": "15"
         },
         {
           "category": "TO",
-          "mine": "17",
-          "opponent": "25"
+          "mine": "33",
+          "opponent": "36"
         }
       ],
       "adds_used": 1,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-02 23:17",
-      "saved_ts": "2026-12-02T23:17+08:00",
+      "saved_at": "12-03 18:09",
+      "saved_ts": "2026-12-03T18:09+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-02 23:18",
+    "updated_at": "2026-12-03 18:11",
     "free_agents": {
       "names": [
         "Duncan Robinson",
@@ -664,7 +662,18 @@
         "drop": []
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-12-05",
+        "drop": "Kelly Oubre Jr.",
+        "add": "Duncan Robinson"
+      },
+      {
+        "day": "2026-12-06",
+        "drop": "Duncan Robinson",
+        "add": "Collin Gillespie"
+      }
+    ],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",
