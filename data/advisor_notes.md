@@ -368,3 +368,4 @@
   計劃：**Brooks（只剩週日 1 場）→ Jrue Holiday（POR 週四、週六）**，約 60%；Holiday 不是 FA 就簽 Meleek Thomas（CLE 四、日）。台北 12/4 11:00 前。Ware 火熱（近 5 場 17.6/11.6）不放；WCJ、Camara 在 keep。
   baek's 4-4（贏 FT%、AST、ST、TO；3PTM 平；輸 FG%、PTS、REB、BLK），剩 12.8 場、模型約 98%；週六 Oubre→Duncan Robinson、週日→Gillespie（100%）。DeRozan 🥶 近 5 場 7 分。
 - 12/3 Holiday 被簽走；使用者問多串流 → 串流位接力：Brooks→Meleek Thomas（四）→Devin Vassell（五）→Cam Spencer（六）→週日放 Spencer、Braun（已無傷）移出 IL。約 48%→74%（只換 Meleek 59%）。共再用 3 adds（6/8）。Spencer FA 狀態未確認，備案 Jaylen Wells（MEM）／John Collins（DET）。
+- 12/3 更正：使用者 12/1「不要丟Braun喔」是問句，不是要求保留 → Braun 從 keep 拿掉。結論不變：放 Brooks（Braun 在 IL，放他不空名單位；長期 Braun 也較好）。
