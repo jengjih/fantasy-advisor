@@ -1,8 +1,4 @@
 {
- "2026-11-18|聯盟一|lineup": "2026-11-18",
- "2026-11-18|聯盟二|lineup": "2026-11-18",
- "2026-11-16|聯盟一|add|Miles McBride|CJ McCollum": "2026-11-18",
- "alert|2026-11-16|聯盟一|Dylan Harper 每日觀察，開打前確認": "2026-11-18",
  "2026-11-19|聯盟一|lineup": "2026-11-19",
  "2026-11-16|聯盟二|add|Mitchell Robinson|Cameron Johnson": "2026-11-19",
  "alert|2026-11-16|聯盟一|Toumani Camara 每日觀察，開打前確認": "2026-11-19",
@@ -56,5 +52,7 @@
  "2026-12-02|聯盟一|lineup": "2026-12-02",
  "2026-11-30|聯盟二|add||Jalen Suggs": "2026-12-02",
  "2026-11-30|聯盟一|add||Dillon Brooks": "2026-12-02",
- "2026-11-30|聯盟一|add|De'Aaron Fox|Brook Lopez": "2026-12-02"
+ "2026-11-30|聯盟一|add|De'Aaron Fox|Brook Lopez": "2026-12-02",
+ "2026-11-30|聯盟一|add|Brook Lopez|Dylan Harper": "2026-12-03",
+ "alert|2026-11-30|聯盟一|LeBron James 每日觀察，開打前確認": "2026-12-03"
 }
