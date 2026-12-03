@@ -88,7 +88,7 @@
       "saved_ts": "2026-12-03T18:09+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-03 23:18",
+    "updated_at": "2026-12-03 23:39",
     "free_agents": {
       "names": [
         "Brook Lopez",
@@ -332,24 +332,28 @@
       {
         "day": "2026-12-03",
         "drop": "Dillon Brooks",
-        "add": "Meleek Thomas"
+        "add": "Christian Braun",
+        "title": "① 放 Brooks → Braun 移出 IL 回陣容",
+        "note": "現在就做，要在②之前（Braun 已無傷，留在 IL 會卡住 Add/Drop）。"
       },
       {
-        "day": "2026-12-04",
-        "drop": "Meleek Thomas",
-        "add": "Devin Vassell"
+        "day": "2026-12-03",
+        "drop": "",
+        "add": "Meleek Thomas",
+        "title": "② LeBron（Q）移進 IL → 空位簽 Meleek Thomas",
+        "note": "③ 接著：台北 12/4 11:30 後（Meleek 打完）～12/5 08:00 前，放 Meleek、LeBron 移出 IL（76人週五有賽）。"
       },
       {
         "day": "2026-12-05",
-        "drop": "Devin Vassell",
-        "add": "Cam Spencer"
+        "drop": "",
+        "add": "Cam Spencer",
+        "title": "④ LeBron 若仍是 Q：移進 IL → 簽 Cam Spencer"
       },
       {
         "day": "2026-12-06",
         "drop": "Cam Spencer",
-        "add": "Christian Braun",
-        "title": "放 Cam Spencer → Braun 移出 IL 回先發",
-        "note": "Braun 已沒有傷標記，週日金塊有比賽。"
+        "add": "Rui Hachimura",
+        "title": "⑤ 放 Cam Spencer → 簽 Rui Hachimura"
       }
     ],
     "keep": [

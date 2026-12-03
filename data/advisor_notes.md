@@ -369,3 +369,4 @@
   baek's 4-4（贏 FT%、AST、ST、TO；3PTM 平；輸 FG%、PTS、REB、BLK），剩 12.8 場、模型約 98%；週六 Oubre→Duncan Robinson、週日→Gillespie（100%）。DeRozan 🥶 近 5 場 7 分。
 - 12/3 Holiday 被簽走；使用者問多串流 → 串流位接力：Brooks→Meleek Thomas（四）→Devin Vassell（五）→Cam Spencer（六）→週日放 Spencer、Braun（已無傷）移出 IL。約 48%→74%（只換 Meleek 59%）。共再用 3 adds（6/8）。Spencer FA 狀態未確認，備案 Jaylen Wells（MEM）／John Collins（DET）。
 - 12/3 更正：使用者 12/1「不要丟Braun喔」是問句，不是要求保留 → Braun 從 keep 拿掉。結論不變：放 Brooks（Braun 在 IL，放他不空名單位；長期 Braun 也較好）。
+- 12/3 使用者：Braun 已無傷 → 要先移出 IL（否則卡 Add/Drop），放他才不划算。新計劃（保留 Braun）：① 放 Brooks、Braun 出 IL ② LeBron（Q）進 IL、簽 Meleek Thomas（四）③ 週五放 Meleek、LeBron 回 ④ 週六若 LeBron 仍 Q 再進 IL 簽 Cam Spencer ⑤ 週日 Spencer→Hachimura。約 72%（放 Braun 接力 69%、不串流 45%）。
