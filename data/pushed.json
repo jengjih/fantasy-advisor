@@ -1,8 +1,4 @@
 {
- "2026-11-19|聯盟一|lineup": "2026-11-19",
- "2026-11-16|聯盟二|add|Mitchell Robinson|Cameron Johnson": "2026-11-19",
- "alert|2026-11-16|聯盟一|Toumani Camara 每日觀察，開打前確認": "2026-11-19",
- "alert|2026-11-16|聯盟一|Austin Reaves 缺陣，ESPN 預估 11/20 回來": "2026-11-19",
  "2026-11-16|聯盟二|add|Mitchell Robinson|Jalen Suggs": "2026-11-20",
  "2026-11-16|聯盟一|add||Tre Jones": "2026-11-20",
  "alert|2026-11-16|聯盟一|Austin Reaves 缺陣，ESPN 預估 11/23 回來": "2026-11-20",
@@ -54,5 +50,9 @@
  "2026-11-30|聯盟一|add||Dillon Brooks": "2026-12-02",
  "2026-11-30|聯盟一|add|De'Aaron Fox|Brook Lopez": "2026-12-02",
  "2026-11-30|聯盟一|add|Brook Lopez|Dylan Harper": "2026-12-03",
- "alert|2026-11-30|聯盟一|LeBron James 每日觀察，開打前確認": "2026-12-03"
+ "alert|2026-11-30|聯盟一|LeBron James 每日觀察，開打前確認": "2026-12-03",
+ "2026-11-30|聯盟一|add||Meleek Thomas": "2026-12-04",
+ "2026-11-30|聯盟二|add|Kelly Oubre Jr.|Duncan Robinson": "2026-12-04",
+ "2026-11-30|聯盟一|add||Cam Spencer": "2026-12-04",
+ "2026-11-30|聯盟一|add|Dillon Brooks|Christian Braun": "2026-12-04"
 }
