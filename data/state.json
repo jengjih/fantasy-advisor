@@ -2,22 +2,22 @@
   "聯盟一": {
     "roster": [
       "Jalen Brunson",
-      "Ayo Dosunmu",
+      "Meleek Thomas",
       "Devin Booker",
       "Toumani Camara",
-      "Dillon Brooks",
-      "LeBron James",
-      "Victor Wembanyama",
       "Bam Adebayo",
+      "Christian Braun",
+      "Victor Wembanyama",
+      "Kel'el Ware",
       "Wendell Carter Jr.",
       "Dylan Harper",
+      "Ayo Dosunmu",
       "Austin Reaves",
-      "Kel'el Ware",
       "Derrick White",
       "Brandin Podziemski"
     ],
     "il": [
-      "Christian Braun",
+      "LeBron James",
       "Jalen Williams"
     ],
     "matchup": {
@@ -26,69 +26,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "156",
-          "opponent": "142"
+          "mine": "173",
+          "opponent": "160"
         },
         {
           "category": "FG%",
-          "mine": ".471",
-          "opponent": ".524"
+          "mine": ".473",
+          "opponent": ".518"
         },
         {
           "category": "FT%",
-          "mine": ".788",
-          "opponent": ".678"
+          "mine": ".731",
+          "opponent": ".717"
         },
         {
           "category": "3PTM",
-          "mine": "38",
-          "opponent": "34"
+          "mine": "45",
+          "opponent": "39"
         },
         {
           "category": "3PT%",
-          "mine": ".325",
-          "opponent": ".324"
+          "mine": ".344",
+          "opponent": ".322"
         },
         {
           "category": "PTS",
-          "mine": "402",
-          "opponent": "377"
+          "mine": "448",
+          "opponent": "435"
         },
         {
           "category": "REB",
-          "mine": "112",
-          "opponent": "132"
+          "mine": "135",
+          "opponent": "152"
         },
         {
           "category": "AST",
-          "mine": "87",
-          "opponent": "94"
+          "mine": "97",
+          "opponent": "110"
         },
         {
           "category": "ST",
-          "mine": "18",
-          "opponent": "24"
+          "mine": "24",
+          "opponent": "28"
         },
         {
           "category": "BLK",
-          "mine": "9",
-          "opponent": "16"
+          "mine": "11",
+          "opponent": "20"
         },
         {
           "category": "TO",
-          "mine": "39",
-          "opponent": "53"
+          "mine": "43",
+          "opponent": "60"
         }
       ],
-      "adds_used": 3,
+      "adds_used": 4,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-03 18:09",
-      "saved_ts": "2026-12-03T18:09+08:00",
+      "saved_at": "12-04 20:46",
+      "saved_ts": "2026-12-04T20:46+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-03 23:39",
+    "updated_at": "2026-12-04 20:48",
     "free_agents": {
       "names": [
         "Brook Lopez",
@@ -330,30 +330,11 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-12-03",
-        "drop": "Dillon Brooks",
-        "add": "Christian Braun",
-        "title": "① 放 Brooks → Braun 移出 IL 回陣容",
-        "note": "現在就做，要在②之前（Braun 已無傷，留在 IL 會卡住 Add/Drop）。"
-      },
-      {
-        "day": "2026-12-03",
-        "drop": "",
-        "add": "Meleek Thomas",
-        "title": "② LeBron（Q）移進 IL → 空位簽 Meleek Thomas",
-        "note": "③ 接著：台北 12/4 11:30 後（Meleek 打完）～12/5 08:00 前，放 Meleek、LeBron 移出 IL（76人週五有賽）。"
-      },
-      {
-        "day": "2026-12-05",
-        "drop": "",
-        "add": "Cam Spencer",
-        "title": "④ LeBron 若仍是 Q：移進 IL → 簽 Cam Spencer"
-      },
-      {
-        "day": "2026-12-06",
-        "drop": "Cam Spencer",
-        "add": "Rui Hachimura",
-        "title": "⑤ 放 Cam Spencer → 簽 Rui Hachimura"
+        "day": "2026-12-04",
+        "drop": "Meleek Thomas",
+        "add": "LeBron James",
+        "title": "放 Meleek Thomas → LeBron 移出 IL 回先發",
+        "note": "LeBron 已沒有 Q，留在 IL 會卡住 Add/Drop；76人美東週五有賽。"
       }
     ],
     "keep": [
@@ -399,59 +380,59 @@
       "categories": [
         {
           "category": "FG%",
-          "mine": ".421",
-          "opponent": ".551"
+          "mine": ".432",
+          "opponent": ".557"
         },
         {
           "category": "FT%",
-          "mine": ".886",
-          "opponent": ".762"
+          "mine": ".881",
+          "opponent": ".742"
         },
         {
           "category": "3PTM",
-          "mine": "37",
-          "opponent": "37"
+          "mine": "42",
+          "opponent": "40"
         },
         {
           "category": "PTS",
-          "mine": "315",
-          "opponent": "343"
+          "mine": "362",
+          "opponent": "363"
         },
         {
           "category": "REB",
-          "mine": "88",
-          "opponent": "107"
+          "mine": "108",
+          "opponent": "115"
         },
         {
           "category": "AST",
-          "mine": "78",
-          "opponent": "60"
+          "mine": "89",
+          "opponent": "74"
         },
         {
           "category": "ST",
-          "mine": "27",
-          "opponent": "19"
+          "mine": "28",
+          "opponent": "22"
         },
         {
           "category": "BLK",
-          "mine": "13",
-          "opponent": "15"
+          "mine": "16",
+          "opponent": "16"
         },
         {
           "category": "TO",
-          "mine": "33",
-          "opponent": "36"
+          "mine": "39",
+          "opponent": "38"
         }
       ],
       "adds_used": 1,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-03 18:09",
-      "saved_ts": "2026-12-03T18:09+08:00",
+      "saved_at": "12-04 20:46",
+      "saved_ts": "2026-12-04T20:46+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-03 18:11",
+    "updated_at": "2026-12-04 20:46",
     "free_agents": {
       "names": [
         "Duncan Robinson",

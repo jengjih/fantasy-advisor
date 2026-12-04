@@ -370,3 +370,5 @@
 - 12/3 Holiday 被簽走；使用者問多串流 → 串流位接力：Brooks→Meleek Thomas（四）→Devin Vassell（五）→Cam Spencer（六）→週日放 Spencer、Braun（已無傷）移出 IL。約 48%→74%（只換 Meleek 59%）。共再用 3 adds（6/8）。Spencer FA 狀態未確認，備案 Jaylen Wells（MEM）／John Collins（DET）。
 - 12/3 更正：使用者 12/1「不要丟Braun喔」是問句，不是要求保留 → Braun 從 keep 拿掉。結論不變：放 Brooks（Braun 在 IL，放他不空名單位；長期 Braun 也較好）。
 - 12/3 使用者：Braun 已無傷 → 要先移出 IL（否則卡 Add/Drop），放他才不划算。新計劃（保留 Braun）：① 放 Brooks、Braun 出 IL ② LeBron（Q）進 IL、簽 Meleek Thomas（四）③ 週五放 Meleek、LeBron 回 ④ 週六若 LeBron 仍 Q 再進 IL 簽 Cam Spencer ⑤ 週日 Spencer→Hachimura。約 72%（放 Braun 接力 69%、不串流 45%）。
+- 12/4 08:45（美東週四打完）：懂球帝 6-5（贏 FGM 173-160、FT% .731/.717、3PTM 45-39、3PT% .344/.322、PTS 448-435、TO；輸 FG%、REB、AST、ST、BLK）。已簽 Meleek（5 分）；LeBron 已沒 Q 卻在 IL → 放 Meleek、LeBron 出 IL（週五）。Camara 18/8/4 抄、Bam 23/13/9 好。剩下：週五 Wemby、Harper、LeBron；週六 Camara、White；週日 8 人。Bam、Podz 本週打完。約 64%（FT% 87%、3PTM 86%、PTS 86%、3PT% 77%）。週六串流沒有可放的人，不再換。
+  baek's 4-4（PTS 362-363、BLK 16-16、TO 39-38 平手邊緣），Kyshawn 28、AD 19/14/3 阻；模型 ~100%（剩餘場次我多）。週六 Oubre→Duncan Robinson、週日→Gillespie 照舊。
