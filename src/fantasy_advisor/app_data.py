@@ -324,7 +324,8 @@ def build_league(label: str, st: dict, players: pd.DataFrame, injuries: pd.DataF
                     chain.append(t)
                     last = t["add"]
             after = pj.simulate(lg, sim_m, pj.apply_steps(mine, pool, steps[:i] + chain), opp, schedule, runs=SIM_RUNS)["win"] if sim_m else None
-            p = scored[scored["key"] == normalize(cand_m.name)].iloc[0]
+            hit = scored[scored["key"] == normalize(cand_m.name)]
+            p = hit.iloc[0] if not hit.empty else an.find_player(scored, cand_m.name)
             cats = [c for c in lg["categories"] if c not in lg["punt"]]
             strong = "、".join(("少失誤" if c == "TO" else zh.CATEGORY[c]) for c in sorted(cats, key=lambda c: -p[f"z_{c}"])[:3] if p[f"z_{c}"] > 0.3)
             game_days = "、".join(_wd(x) for x in s["add_days"])
