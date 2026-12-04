@@ -432,7 +432,7 @@
       "saved_ts": "2026-12-04T20:46+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-04 20:46",
+    "updated_at": "2026-12-04 22:07",
     "free_agents": {
       "names": [
         "Duncan Robinson",
@@ -664,14 +664,9 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-12-05",
-        "drop": "Kelly Oubre Jr.",
-        "add": "Duncan Robinson"
-      },
-      {
         "day": "2026-12-06",
-        "drop": "Duncan Robinson",
-        "add": "Collin Gillespie"
+        "drop": "Kelly Oubre Jr.",
+        "add": "Johnny Beringer"
       }
     ],
     "keep": [
