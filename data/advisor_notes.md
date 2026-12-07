@@ -373,3 +373,8 @@
 - 12/4 08:45（美東週四打完）：懂球帝 6-5（贏 FGM 173-160、FT% .731/.717、3PTM 45-39、3PT% .344/.322、PTS 448-435、TO；輸 FG%、REB、AST、ST、BLK）。已簽 Meleek（5 分）；LeBron 已沒 Q 卻在 IL → 放 Meleek、LeBron 出 IL（週五）。Camara 18/8/4 抄、Bam 23/13/9 好。剩下：週五 Wemby、Harper、LeBron；週六 Camara、White；週日 8 人。Bam、Podz 本週打完。約 64%（FT% 87%、3PTM 86%、PTS 86%、3PT% 77%）。週六串流沒有可放的人，不再換。
   baek's 4-4（PTS 362-363、BLK 16-16、TO 39-38 平手邊緣），Kyshawn 28、AD 19/14/3 阻；模型 ~100%（剩餘場次我多）。週六 Oubre→Duncan Robinson、週日→Gillespie 照舊。
 - 12/4 Duncan Robinson 被簽走 → baek's 週六沒有可串的人；改週日 Oubre→Johnny Beringer（MIN 中鋒，補 BLK；備案 Jaxson Hayes、Keegan Murray）。本週已約 100%，換不換差很小。
+
+## 第 7 週結算（12/7）— 兩邊都贏
+- 懂球帝 **6-5 贏宿敵尚恩**（贏 FGM 248-236、FT% .778/.684、3PTM 64-59、3PT% .346/.345、PTS 658-624、TO 61-81；輸 FG%、REB、AST、ST、BLK）。美東週日比賽 12/7 台北 12:00 前全部打完，Yahoo 標 Winner 要等美東日期結束、結算跑完。
+- baek's **7-2 贏溜馬三劍客**。
+- 第 8 週：等使用者傳兩邊的對手與 Matchup 截圖再排計劃（懂球帝 adds 重置 8 次、baek's 4 次）。
