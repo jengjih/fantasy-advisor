@@ -1,10 +1,4 @@
 {
- "2026-11-23|聯盟一|lineup": "2026-11-23",
- "2026-11-23|聯盟二|add|Keegan Murray|Draymond Green": "2026-11-23",
- "alert|2026-11-23|聯盟一|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-11-23",
- "alert|2026-11-23|聯盟一|Victor Wembanyama 每日觀察，開打前確認": "2026-11-23",
- "alert|2026-11-23|聯盟一|De'Aaron Fox 每日觀察，開打前確認": "2026-11-23",
- "alert|2026-11-23|聯盟二|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-11-23",
  "2026-11-23|聯盟一|add|Sam Hauser|Kel'el Ware": "2026-11-24",
  "2026-11-23|聯盟一|add|Josh Hart|Dillon Brooks": "2026-11-24",
  "alert|2026-11-23|聯盟二|Joel Embiid 每日觀察，開打前確認": "2026-11-24",
@@ -46,5 +40,10 @@
  "2026-11-30|聯盟一|add|Dillon Brooks|Christian Braun": "2026-12-04",
  "2026-11-30|聯盟一|add|Meleek Thomas|LeBron James": "2026-12-05",
  "2026-11-30|聯盟二|add|Kelly Oubre Jr.|Johnny Beringer": "2026-12-05",
- "alert|2026-11-30|聯盟一|Meleek Thomas 每日觀察，開打前確認": "2026-12-07"
+ "alert|2026-11-30|聯盟一|Meleek Thomas 每日觀察，開打前確認": "2026-12-07",
+ "2026-12-07|聯盟一|add|Meleek Thomas|LeBron James": "2026-12-08",
+ "2026-12-07|聯盟二|add|Kelly Oubre Jr.|Johnny Beringer": "2026-12-08",
+ "alert|2026-12-07|聯盟一|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-12-08",
+ "alert|2026-12-07|聯盟一|Meleek Thomas 每日觀察，開打前確認": "2026-12-08",
+ "alert|2026-12-07|聯盟二|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-12-08"
 }
