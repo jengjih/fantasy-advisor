@@ -26,69 +26,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "173",
-          "opponent": "160"
+          "mine": "248",
+          "opponent": "236"
         },
         {
           "category": "FG%",
-          "mine": ".473",
-          "opponent": ".518"
+          "mine": ".482",
+          "opponent": ".514"
         },
         {
           "category": "FT%",
-          "mine": ".731",
-          "opponent": ".717"
+          "mine": ".778",
+          "opponent": ".684"
         },
         {
           "category": "3PTM",
-          "mine": "45",
-          "opponent": "39"
+          "mine": "64",
+          "opponent": "59"
         },
         {
           "category": "3PT%",
-          "mine": ".344",
-          "opponent": ".322"
+          "mine": ".346",
+          "opponent": ".345"
         },
         {
           "category": "PTS",
-          "mine": "448",
-          "opponent": "435"
+          "mine": "658",
+          "opponent": "624"
         },
         {
           "category": "REB",
-          "mine": "135",
-          "opponent": "152"
+          "mine": "177",
+          "opponent": "221"
         },
         {
           "category": "AST",
-          "mine": "97",
-          "opponent": "110"
+          "mine": "130",
+          "opponent": "152"
         },
         {
           "category": "ST",
-          "mine": "24",
-          "opponent": "28"
+          "mine": "30",
+          "opponent": "38"
         },
         {
           "category": "BLK",
-          "mine": "11",
-          "opponent": "20"
+          "mine": "15",
+          "opponent": "25"
         },
         {
           "category": "TO",
-          "mine": "43",
-          "opponent": "60"
+          "mine": "61",
+          "opponent": "81"
         }
       ],
-      "adds_used": 4,
+      "adds_used": 3,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-04 20:46",
-      "saved_ts": "2026-12-04T20:46+08:00",
-      "week_monday": "2026-11-30"
+      "saved_at": "12-09 09:31",
+      "saved_ts": "2026-12-07T11:36+08:00",
+      "week_monday": "2026-12-07"
     },
-    "updated_at": "2026-12-04 20:48",
+    "updated_at": "2026-12-09 09:31",
     "free_agents": {
       "names": [
         "Brook Lopez",
