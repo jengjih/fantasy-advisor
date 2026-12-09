@@ -90,9 +90,16 @@ def find_player(players: pd.DataFrame, name: str) -> pd.Series | None:
 
 # ---------- 賽程 ----------
 
+# Yahoo 把某些週合併成兩週一期（例如 NBA 盃淘汰賽期間）：{開始的週一: 結束的週日}
+LONG_WEEKS = {date(2026, 11, 30): date(2026, 12, 13)}
+
+
 def week_range(day: date) -> tuple[date, date]:
-    """Yahoo fantasy 週：週一到週日。"""
+    """Yahoo fantasy 週：週一到週日；合併週（LONG_WEEKS）回傳整段。"""
     monday = day - timedelta(days=day.weekday())
+    for start, end in LONG_WEEKS.items():
+        if start <= day <= end:
+            return start, end
     return monday, monday + timedelta(days=6)
 
 
