@@ -25,58 +25,58 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "248",
-          "opponent": "236"
+          "mine": "277",
+          "opponent": "266"
         },
         {
           "category": "FG%",
-          "mine": ".482",
-          "opponent": ".514"
+          "mine": ".479",
+          "opponent": ".511"
         },
         {
           "category": "FT%",
-          "mine": ".778",
-          "opponent": ".684"
+          "mine": ".741",
+          "opponent": ".769"
         },
         {
           "category": "3PTM",
-          "mine": "64",
-          "opponent": "59"
+          "mine": "74",
+          "opponent": "68"
         },
         {
           "category": "3PT%",
-          "mine": ".346",
-          "opponent": ".345"
+          "mine": ".351",
+          "opponent": ".349"
         },
         {
           "category": "PTS",
-          "mine": "658",
-          "opponent": "624"
+          "mine": "746",
+          "opponent": "703"
         },
         {
           "category": "REB",
-          "mine": "177",
-          "opponent": "221"
+          "mine": "203",
+          "opponent": "256"
         },
         {
           "category": "AST",
-          "mine": "130",
-          "opponent": "152"
+          "mine": "138",
+          "opponent": "172"
         },
         {
           "category": "ST",
-          "mine": "30",
-          "opponent": "38"
+          "mine": "35",
+          "opponent": "42"
         },
         {
           "category": "BLK",
-          "mine": "15",
-          "opponent": "25"
+          "mine": "20",
+          "opponent": "26"
         },
         {
           "category": "TO",
-          "mine": "61",
-          "opponent": "81"
+          "mine": "67",
+          "opponent": "94"
         }
       ],
       "adds_used": 3,
@@ -87,7 +87,7 @@
       "saved_ts": "2026-12-07T13:00+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-10 09:57",
+    "updated_at": "2026-12-10 23:12",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -108,7 +108,7 @@
         "Derrick Jones Jr.",
         "Josh Hart",
         "Ja'Kobe Walter",
-        "De'Andre Hunter",
+        "DeAndre Hunter",
         "Jalen Suggs",
         "Danny Wolf",
         "Collin Gillespie",
@@ -116,7 +116,7 @@
         "Collin Murray-Boyles",
         "Jakob Poeltl"
       ],
-      "saved_ts": "2026-12-10T09:53+08:00"
+      "saved_ts": "2026-12-10T23:11+08:00"
     },
     "opponent_roster": {
       "opponent": "尚恩·李文斯頓",
@@ -333,8 +333,10 @@
     "planned_adds": [
       {
         "day": "2026-12-10",
-        "drop": "Christian Braun",
-        "add": "Devin Vassell"
+        "drop": "",
+        "add": "Devin Vassell",
+        "title": "Harper（Q）移進 IL → 空位簽 Devin Vassell",
+        "note": "Harper 回來時再放 Vassell。"
       }
     ],
     "keep": [
@@ -351,28 +353,32 @@
     "sit_first": [],
     "plan_only": true,
     "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）",
-    "bench_today": {}
+    "bench_today": {
+      "2026-12-10": [
+        "Wendell Carter Jr."
+      ]
+    }
   },
   "聯盟二": {
     "roster": [
       "Ayo Dosunmu",
-      "Nickeil Alexander-Walker",
+      "Kyshawn George",
       "Luka Dončić",
       "DeMar DeRozan",
       "Kelly Oubre Jr.",
       "Saddiq Bey",
       "Anthony Davis",
       "Joel Embiid",
-      "Payton Pritchard",
       "Jalen Suggs",
       "Jabari Smith Jr.",
+      "Nickeil Alexander-Walker",
       "Devin Vassell",
-      "Kyshawn George"
+      "Payton Pritchard"
     ],
     "il": [
-      "Kon Knueppel",
+      "Myles Turner",
       "LaMelo Ball",
-      "Myles Turner"
+      "Kon Knueppel"
     ],
     "matchup": {
       "week": 7,
@@ -380,48 +386,48 @@
       "categories": [
         {
           "category": "FG%",
-          "mine": ".432",
-          "opponent": ".557"
+          "mine": ".431",
+          "opponent": ".418"
         },
         {
           "category": "FT%",
-          "mine": ".881",
-          "opponent": ".742"
+          "mine": ".786",
+          "opponent": ".912"
         },
         {
           "category": "3PTM",
-          "mine": "42",
-          "opponent": "40"
+          "mine": "54",
+          "opponent": "51"
         },
         {
           "category": "PTS",
-          "mine": "362",
-          "opponent": "363"
+          "mine": "441",
+          "opponent": "471"
         },
         {
           "category": "REB",
-          "mine": "108",
-          "opponent": "115"
+          "mine": "127",
+          "opponent": "160"
         },
         {
           "category": "AST",
-          "mine": "89",
-          "opponent": "74"
+          "mine": "108",
+          "opponent": "105"
         },
         {
           "category": "ST",
-          "mine": "28",
-          "opponent": "22"
+          "mine": "32",
+          "opponent": "28"
         },
         {
           "category": "BLK",
-          "mine": "16",
-          "opponent": "16"
+          "mine": "20",
+          "opponent": "19"
         },
         {
           "category": "TO",
-          "mine": "39",
-          "opponent": "38"
+          "mine": "48",
+          "opponent": "55"
         }
       ],
       "adds_used": 1,
@@ -432,38 +438,37 @@
       "saved_ts": "2026-12-04T20:46+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-10 09:57",
+    "updated_at": "2026-12-10 23:12",
     "free_agents": {
       "names": [
-        "De'Andre Hunter",
+        "DeAndre Hunter",
         "Sam Merrill",
-        "Joan Beringer",
         "Ryan Conwell",
         "Pelle Larsson",
         "Landry Shamet",
         "Jaxson Hayes",
+        "Aaron Nesmith",
         "Danny Wolf",
         "Precious Achiuwa",
         "T.J. McConnell",
         "Tre Jones",
         "Isaac Okoro",
-        "Keaton Wagler",
+        "Kobe Wagler",
         "Robert Williams III",
-        "Nikola Vucevic",
+        "Nikola Vučević",
         "Jaylon Tyson",
         "Draymond Green",
-        "Egor Demin",
+        "Egor Dëmin",
         "Obi Toppin",
         "Jake LaRavia",
-        "Adem Bona",
         "Max Strus",
-        "Caleb Martin",
+        "Chris Martin",
         "Sandro Mamukelashvili",
         "Sam Hauser",
         "Zaccharie Risacher",
         "Jordan Goodwin"
       ],
-      "saved_ts": "2026-12-10T09:53+08:00"
+      "saved_ts": "2026-12-10T23:11+08:00"
     },
     "opponent_roster": {
       "opponent": "溜馬三劍客",
@@ -657,13 +662,8 @@
     ],
     "planned_adds": [
       {
-        "day": "2026-12-11",
-        "drop": "Kelly Oubre Jr.",
-        "add": "Sam Hauser"
-      },
-      {
-        "day": "2026-12-13",
-        "drop": "Jalen Suggs",
+        "day": "2026-12-10",
+        "drop": "DeMar DeRozan",
         "add": "Tre Jones"
       }
     ],
