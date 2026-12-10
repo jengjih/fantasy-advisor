@@ -394,3 +394,4 @@
 - 12/10 09:51：兩邊都是合併週（11/30–12/13）。懂球帝 Yahoo 5-6 vs 尚恩（ESPN 估：贏 FGM、FT%、3PTM、PTS、TO；3PT%、ST、BLK 搖擺；FG%、REB、AST 輸），不換約 77%。
   計劃：Harper（Q 腳踝）進 IL、空位簽 Devin Vassell（SAS 五、日）→ 約 82%（放 Camara 84% 但 Camara 在 keep）。美東週四 11 人有賽，WCJ 坐、Braun 上。Garland 在 FA（長期 13.6），VanVleet 14.9。
   baek's vs 溜馬 5-4；Luka O（小腿，約 12/14），IL 三格都是 O，Luka 只能坐板凳。放 DeRozan（近況冷、長期 7.3）→ Tre Jones（CHI 四、日）約 68%→72%。baek's 估算基準是 12/4 截圖，需要新 Matchup 截圖。
+- 12/10 決定：baek's 不放 Turner，Luka（O）移板凳。DeRozan→Tre Jones 照計劃。
