@@ -83,37 +83,40 @@
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-09 09:31",
-      "saved_ts": "2026-12-07T11:36+08:00",
+      "saved_at": "12-07 13:00",
+      "saved_ts": "2026-12-07T13:00+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-09 09:31",
+    "updated_at": "2026-12-10 09:57",
     "free_agents": {
       "names": [
-        "Brook Lopez",
-        "Grayson Allen",
-        "Tristan da Silva",
+        "Darius Garland",
+        "Duncan Robinson",
+        "Fred VanVleet",
+        "Norman Powell",
+        "Matisse Thybulle",
         "Cameron Johnson",
-        "Jaylen Wells",
-        "Jordan Poole",
-        "Ja'Kobe Walter",
-        "Rui Hachimura",
         "Daniel Gafford",
+        "Jaime Jaquez Jr.",
+        "Zach Edey",
+        "Jordan Poole",
+        "Landry Shamet",
+        "Reed Sheppard",
+        "Rui Hachimura",
+        "Dillon Brooks",
         "Devin Vassell",
         "Derrick Jones Jr.",
+        "Josh Hart",
+        "Ja'Kobe Walter",
+        "De'Andre Hunter",
         "Jalen Suggs",
-        "Collin Gillespie",
-        "Reed Sheppard",
-        "Dillon Brooks",
-        "Kris Dunn",
-        "Collin Murray-Boyles",
-        "Lindy Black",
-        "Nic Claxton",
-        "Keegan Murray",
         "Danny Wolf",
-        "Kelly Oubre Jr."
+        "Collin Gillespie",
+        "Keegan Murray",
+        "Collin Murray-Boyles",
+        "Jakob Poeltl"
       ],
-      "saved_ts": "2026-12-01T22:51+08:00"
+      "saved_ts": "2026-12-10T09:53+08:00"
     },
     "opponent_roster": {
       "opponent": "尚恩·李文斯頓",
@@ -327,7 +330,13 @@
         ]
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-12-10",
+        "drop": "Christian Braun",
+        "add": "Devin Vassell"
+      }
+    ],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -423,45 +432,38 @@
       "saved_ts": "2026-12-04T20:46+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-04 22:07",
+    "updated_at": "2026-12-10 09:57",
     "free_agents": {
       "names": [
-        "Duncan Robinson",
-        "Jalen Suggs",
-        "Keegan Murray",
-        "Collin Gillespie",
-        "DeAndre Hunter",
-        "Johnny Beringer",
-        "Jaylon Tyson",
-        "Tre Jones",
-        "Max Strus",
-        "Jaxson Hayes",
-        "Obi Toppin",
-        "Al Horford",
-        "Adem Bona",
+        "De'Andre Hunter",
+        "Sam Merrill",
+        "Joan Beringer",
+        "Ryan Conwell",
+        "Pelle Larsson",
         "Landry Shamet",
-        "Marcus Smart",
-        "Jamal Shead",
-        "Naji Marshall",
-        "Zaccharie Risacher",
+        "Jaxson Hayes",
+        "Danny Wolf",
+        "Precious Achiuwa",
+        "T.J. McConnell",
+        "Tre Jones",
+        "Isaac Okoro",
+        "Keaton Wagler",
+        "Robert Williams III",
+        "Nikola Vucevic",
+        "Jaylon Tyson",
+        "Draymond Green",
+        "Egor Demin",
+        "Obi Toppin",
+        "Jake LaRavia",
+        "Adem Bona",
+        "Max Strus",
+        "Caleb Martin",
         "Sandro Mamukelashvili",
         "Sam Hauser",
-        "Nikola Vučević",
-        "Draymond Green",
-        "Precious Achiuwa",
-        "Isaac Okoro",
-        "Kobe Flemings",
-        "Jordan Goodwin",
-        "Jake LaRavia",
-        "Kevin Wagler",
-        "Ryan Conwell",
-        "Sam Merrill",
-        "Aaron Nesmith",
-        "Max Thomas",
-        "Danny Wolf",
-        "Lindy Black"
+        "Zaccharie Risacher",
+        "Jordan Goodwin"
       ],
-      "saved_ts": "2026-12-01T23:01+08:00"
+      "saved_ts": "2026-12-10T09:53+08:00"
     },
     "opponent_roster": {
       "opponent": "溜馬三劍客",
@@ -653,7 +655,18 @@
         "drop": []
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-12-11",
+        "drop": "Kelly Oubre Jr.",
+        "add": "Sam Hauser"
+      },
+      {
+        "day": "2026-12-13",
+        "drop": "Jalen Suggs",
+        "add": "Tre Jones"
+      }
+    ],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",
