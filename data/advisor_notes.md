@@ -398,3 +398,4 @@
 - 12/12 10:45（美東 12/11 打完，合併週剩 12/12、12/13）：懂球帝 6-5（3PT% .354/.349 最險），約 77%：穩 FGM/FT%/3PTM/PTS/TO，3PT% 61%，AST 9%、ST 14%、BLK 23%。Vassell 沒簽、Harper 已健康回板凳。換人最多 +3–5%（放 Braun→Garland/Vassell 約 80%）不值得，不換。美東 12/12 剛好 10 人有賽全上。
   近況：🔥 Podz 9-9 23 分、Wemby 30/14、Reaves 34 分；🥶 Braun 近 4 場 8.8 分。尚恩：Zion 31、Avdija 27（11 失誤）。
   baek's 6-3，約 90%：FG%、3PTM、TO 輸；REB 71%、PTS 85%、FT% 76%。不換（最多 +1%）。Luka Q 沒賽、坐板凳。KG 6 阻、AD 14/7/5 阻。
+- 12/12 使用者追問「全都不用換？」→ 我只試了單筆替換、漏看週日空位（懂球帝週日只 3 人有賽）。改：懂球帝 Braun（打完週六）→ Darius Garland（LAC 週日）77%→84%；baek's Suggs（打完週六）→ Danny Wolf（BKN 週日）90%→96%，備案 DeAndre Hunter。
