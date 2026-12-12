@@ -25,69 +25,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "277",
-          "opponent": "266"
+          "mine": "341",
+          "opponent": "315"
         },
         {
           "category": "FG%",
-          "mine": ".479",
-          "opponent": ".511"
+          "mine": ".480",
+          "opponent": ".501"
         },
         {
           "category": "FT%",
-          "mine": ".741",
-          "opponent": ".769"
+          "mine": ".775",
+          "opponent": ".703"
         },
         {
           "category": "3PTM",
-          "mine": "74",
-          "opponent": "68"
+          "mine": "90",
+          "opponent": "80"
         },
         {
           "category": "3PT%",
-          "mine": ".351",
+          "mine": ".354",
           "opponent": ".349"
         },
         {
           "category": "PTS",
-          "mine": "746",
-          "opponent": "703"
+          "mine": "917",
+          "opponent": "840"
         },
         {
           "category": "REB",
-          "mine": "203",
-          "opponent": "256"
+          "mine": "258",
+          "opponent": "317"
         },
         {
           "category": "AST",
-          "mine": "138",
-          "opponent": "172"
+          "mine": "179",
+          "opponent": "196"
         },
         {
           "category": "ST",
-          "mine": "35",
-          "opponent": "42"
+          "mine": "45",
+          "opponent": "52"
         },
         {
           "category": "BLK",
-          "mine": "20",
-          "opponent": "26"
+          "mine": "27",
+          "opponent": "31"
         },
         {
           "category": "TO",
-          "mine": "67",
-          "opponent": "94"
+          "mine": "88",
+          "opponent": "122"
         }
       ],
       "adds_used": 3,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-07 13:00",
-      "saved_ts": "2026-12-07T13:00+08:00",
+      "saved_at": "12-12 22:47",
+      "saved_ts": "2026-12-12T22:47+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-10 23:12",
+    "updated_at": "2026-12-12 22:48",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -330,15 +330,7 @@
         ]
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-10",
-        "drop": "",
-        "add": "Devin Vassell",
-        "title": "Harper（Q）移進 IL → 空位簽 Devin Vassell",
-        "note": "Harper 回來時再放 Vassell。"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -353,18 +345,13 @@
     "sit_first": [],
     "plan_only": true,
     "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）",
-    "bench_today": {
-      "2026-12-10": [
-        "Wendell Carter Jr."
-      ]
-    }
+    "bench_today": {}
   },
   "聯盟二": {
     "roster": [
       "Ayo Dosunmu",
       "Kyshawn George",
       "Luka Dončić",
-      "DeMar DeRozan",
       "Kelly Oubre Jr.",
       "Saddiq Bey",
       "Anthony Davis",
@@ -373,7 +360,8 @@
       "Jabari Smith Jr.",
       "Nickeil Alexander-Walker",
       "Devin Vassell",
-      "Payton Pritchard"
+      "Payton Pritchard",
+      "Tre Jones"
     ],
     "il": [
       "Myles Turner",
@@ -386,59 +374,59 @@
       "categories": [
         {
           "category": "FG%",
-          "mine": ".431",
-          "opponent": ".418"
+          "mine": ".457",
+          "opponent": ".520"
         },
         {
           "category": "FT%",
-          "mine": ".786",
-          "opponent": ".912"
+          "mine": ".831",
+          "opponent": ".822"
         },
         {
           "category": "3PTM",
-          "mine": "54",
-          "opponent": "51"
+          "mine": "85",
+          "opponent": "93"
         },
         {
           "category": "PTS",
-          "mine": "441",
-          "opponent": "471"
+          "mine": "760",
+          "opponent": "754"
         },
         {
           "category": "REB",
-          "mine": "127",
-          "opponent": "160"
+          "mine": "240",
+          "opponent": "230"
         },
         {
           "category": "AST",
-          "mine": "108",
-          "opponent": "105"
+          "mine": "166",
+          "opponent": "154"
         },
         {
           "category": "ST",
-          "mine": "32",
-          "opponent": "28"
+          "mine": "57",
+          "opponent": "39"
         },
         {
           "category": "BLK",
-          "mine": "20",
-          "opponent": "19"
+          "mine": "43",
+          "opponent": "32"
         },
         {
           "category": "TO",
-          "mine": "48",
-          "opponent": "55"
+          "mine": "80",
+          "opponent": "75"
         }
       ],
-      "adds_used": 1,
+      "adds_used": 2,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-04 20:46",
-      "saved_ts": "2026-12-04T20:46+08:00",
+      "saved_at": "12-12 22:47",
+      "saved_ts": "2026-12-12T22:47+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-10 23:12",
+    "updated_at": "2026-12-12 22:48",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -660,13 +648,7 @@
         "drop": []
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-10",
-        "drop": "DeMar DeRozan",
-        "add": "Tre Jones"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",

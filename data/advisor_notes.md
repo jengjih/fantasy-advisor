@@ -395,3 +395,6 @@
   計劃：Harper（Q 腳踝）進 IL、空位簽 Devin Vassell（SAS 五、日）→ 約 82%（放 Camara 84% 但 Camara 在 keep）。美東週四 11 人有賽，WCJ 坐、Braun 上。Garland 在 FA（長期 13.6），VanVleet 14.9。
   baek's vs 溜馬 5-4；Luka O（小腿，約 12/14），IL 三格都是 O，Luka 只能坐板凳。放 DeRozan（近況冷、長期 7.3）→ Tre Jones（CHI 四、日）約 68%→72%。baek's 估算基準是 12/4 截圖，需要新 Matchup 截圖。
 - 12/10 決定：baek's 不放 Turner，Luka（O）移板凳。DeRozan→Tre Jones 照計劃。
+- 12/12 10:45（美東 12/11 打完，合併週剩 12/12、12/13）：懂球帝 6-5（3PT% .354/.349 最險），約 77%：穩 FGM/FT%/3PTM/PTS/TO，3PT% 61%，AST 9%、ST 14%、BLK 23%。Vassell 沒簽、Harper 已健康回板凳。換人最多 +3–5%（放 Braun→Garland/Vassell 約 80%）不值得，不換。美東 12/12 剛好 10 人有賽全上。
+  近況：🔥 Podz 9-9 23 分、Wemby 30/14、Reaves 34 分；🥶 Braun 近 4 場 8.8 分。尚恩：Zion 31、Avdija 27（11 失誤）。
+  baek's 6-3，約 90%：FG%、3PTM、TO 輸；REB 71%、PTS 85%、FT% 76%。不換（最多 +1%）。Luka Q 沒賽、坐板凳。KG 6 阻、AD 14/7/5 阻。
