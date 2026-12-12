@@ -399,3 +399,4 @@
   近況：🔥 Podz 9-9 23 分、Wemby 30/14、Reaves 34 分；🥶 Braun 近 4 場 8.8 分。尚恩：Zion 31、Avdija 27（11 失誤）。
   baek's 6-3，約 90%：FG%、3PTM、TO 輸；REB 71%、PTS 85%、FT% 76%。不換（最多 +1%）。Luka Q 沒賽、坐板凳。KG 6 阻、AD 14/7/5 阻。
 - 12/12 使用者追問「全都不用換？」→ 我只試了單筆替換、漏看週日空位（懂球帝週日只 3 人有賽）。改：懂球帝 Braun（打完週六）→ Darius Garland（LAC 週日）77%→84%；baek's Suggs（打完週六）→ Danny Wolf（BKN 週日）90%→96%，備案 DeAndre Hunter。
+- 12/12 Garland 被簽走 → 懂球帝 Braun→Fred VanVleet（83%），備案 DJJ、Poeltl、Murray-Boyles；baek's 備案 Hunter、Toppin、Strus。之後推薦簽人一律附 3 個備案（使用者：不要每次都要我講）。

@@ -87,7 +87,7 @@
       "saved_ts": "2026-12-12T22:47+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-12 22:52",
+    "updated_at": "2026-12-12 23:32",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -334,7 +334,8 @@
       {
         "day": "2026-12-13",
         "drop": "Christian Braun",
-        "add": "Darius Garland"
+        "add": "Fred VanVleet",
+        "note": "被簽走依序改：Derrick Jones Jr.、Jakob Poeltl、Collin Murray-Boyles。"
       }
     ],
     "keep": [
@@ -658,7 +659,8 @@
       {
         "day": "2026-12-13",
         "drop": "Jalen Suggs",
-        "add": "Danny Wolf"
+        "add": "Danny Wolf",
+        "note": "被簽走依序改：DeAndre Hunter、Obi Toppin、Max Strus。"
       }
     ],
     "keep": [
