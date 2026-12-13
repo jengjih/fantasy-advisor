@@ -25,69 +25,69 @@
       "categories": [
         {
           "category": "FGM",
-          "mine": "341",
-          "opponent": "315"
+          "mine": "402",
+          "opponent": "367"
         },
         {
           "category": "FG%",
-          "mine": ".480",
-          "opponent": ".501"
+          "mine": ".477",
+          "opponent": ".495"
         },
         {
           "category": "FT%",
-          "mine": ".775",
-          "opponent": ".703"
+          "mine": ".772",
+          "opponent": ".671"
         },
         {
           "category": "3PTM",
-          "mine": "90",
-          "opponent": "80"
+          "mine": "112",
+          "opponent": "93"
         },
         {
           "category": "3PT%",
-          "mine": ".354",
-          "opponent": ".349"
+          "mine": ".362",
+          "opponent": ".339"
         },
         {
           "category": "PTS",
-          "mine": "917",
-          "opponent": "840"
+          "mine": "1095",
+          "opponent": "974"
         },
         {
           "category": "REB",
-          "mine": "258",
-          "opponent": "317"
+          "mine": "312",
+          "opponent": "368"
         },
         {
           "category": "AST",
-          "mine": "179",
-          "opponent": "196"
+          "mine": "214",
+          "opponent": "235"
         },
         {
           "category": "ST",
-          "mine": "45",
-          "opponent": "52"
+          "mine": "52",
+          "opponent": "67"
         },
         {
           "category": "BLK",
-          "mine": "27",
-          "opponent": "31"
+          "mine": "31",
+          "opponent": "38"
         },
         {
           "category": "TO",
-          "mine": "88",
-          "opponent": "122"
+          "mine": "104",
+          "opponent": "135"
         }
       ],
       "adds_used": 3,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-12 22:47",
-      "saved_ts": "2026-12-12T22:47+08:00",
+      "saved_at": "12-14 00:27",
+      "saved_ts": "2026-12-14T00:27+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-12 23:32",
+    "updated_at": "2026-12-14 00:27",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -330,14 +330,7 @@
         ]
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-13",
-        "drop": "Christian Braun",
-        "add": "Fred VanVleet",
-        "note": "被簽走依序改：Derrick Jones Jr.、Jakob Poeltl、Collin Murray-Boyles。"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -433,7 +426,7 @@
       "saved_ts": "2026-12-12T22:47+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-12 22:52",
+    "updated_at": "2026-12-14 00:27",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -660,7 +653,7 @@
         "day": "2026-12-13",
         "drop": "Jalen Suggs",
         "add": "Danny Wolf",
-        "note": "被簽走依序改：DeAndre Hunter、Obi Toppin、Max Strus。"
+        "note": "被簽走依序改：DeAndre Hunter、Obi Toppin、Precious Achiuwa。Pritchard（O，私人原因）移板凳。"
       }
     ],
     "keep": [
