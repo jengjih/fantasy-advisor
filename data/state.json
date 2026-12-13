@@ -356,12 +356,12 @@
       "Saddiq Bey",
       "Anthony Davis",
       "Joel Embiid",
-      "Jalen Suggs",
       "Jabari Smith Jr.",
       "Nickeil Alexander-Walker",
       "Devin Vassell",
       "Payton Pritchard",
-      "Tre Jones"
+      "Tre Jones",
+      "Danny Wolf"
     ],
     "il": [
       "Myles Turner",
@@ -426,7 +426,7 @@
       "saved_ts": "2026-12-12T22:47+08:00",
       "week_monday": "2026-11-30"
     },
-    "updated_at": "2026-12-14 00:27",
+    "updated_at": "2026-12-14 00:33",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -646,6 +646,15 @@
           "LaMelo Ball"
         ],
         "drop": []
+      },
+      {
+        "date": "2026-12-13",
+        "add": [
+          "Danny Wolf"
+        ],
+        "drop": [
+          "Jalen Suggs"
+        ]
       }
     ],
     "planned_adds": [

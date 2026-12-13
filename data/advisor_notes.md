@@ -401,3 +401,4 @@
 - 12/12 使用者追問「全都不用換？」→ 我只試了單筆替換、漏看週日空位（懂球帝週日只 3 人有賽）。改：懂球帝 Braun（打完週六）→ Darius Garland（LAC 週日）77%→84%；baek's Suggs（打完週六）→ Danny Wolf（BKN 週日）90%→96%，備案 DeAndre Hunter。
 - 12/12 Garland 被簽走 → 懂球帝 Braun→Fred VanVleet（83%），備案 DJJ、Poeltl、Murray-Boyles；baek's 備案 Hunter、Toppin、Strus。之後推薦簽人一律附 3 個備案（使用者：不要每次都要我講）。
 - 12/13 12:25：懂球帝 6-5，FGM/FT%/3PTM/3PT%(.362/.339)/PTS/TO 都大幅領先，尚恩只剩 2 場 → 已鎖定，不用再換（Braun→VanVleet 取消）。baek's 7-2：Pritchard O（私人）移板凳；放 Suggs 簽 Danny Wolf（備案 Hunter、Toppin、Achiuwa）。
+- 12/13 12:32 已 Suggs→Wolf，Wolf 排 C。Pritchard（O）留先發沒差：板凳 Dosunmu、NAW、Luka 週日都沒賽。
