@@ -402,3 +402,8 @@
 - 12/12 Garland 被簽走 → 懂球帝 Braun→Fred VanVleet（83%），備案 DJJ、Poeltl、Murray-Boyles；baek's 備案 Hunter、Toppin、Strus。之後推薦簽人一律附 3 個備案（使用者：不要每次都要我講）。
 - 12/13 12:25：懂球帝 6-5，FGM/FT%/3PTM/3PT%(.362/.339)/PTS/TO 都大幅領先，尚恩只剩 2 場 → 已鎖定，不用再換（Braun→VanVleet 取消）。baek's 7-2：Pritchard O（私人）移板凳；放 Suggs 簽 Danny Wolf（備案 Hunter、Toppin、Achiuwa）。
 - 12/13 12:32 已 Suggs→Wolf，Wolf 排 C。Pritchard（O）留先發沒差：板凳 Dosunmu、NAW、Luka 週日都沒賽。
+
+## 第 8 週（12/14–12/20）
+- 第 7 週結算：懂球帝 6-5 贏宿敵尚恩；baek's 7-2 贏溜馬。
+- 懂球帝 vs 杜小帥（原 Sun，第 2 名）：不換約 37%（對手 Durant、Şengün、Embiid、AD、Siakam…很強）。Harper O（約 12/15 回）→ 進 IL、空位簽 Cameron Johnson 約 43%（備案 Gafford、Edey）。弱項 3PTM、FGM、FT%；強 BLK、ST。Brunson Q。
+- baek's vs 無慼（第 1 名）：約 54%。Pritchard O、Luka O（約 12/16）、IL 滿；平日不用 adds，週日 Tre Jones→Jaxson Hayes 58%。FA 名單是 12/12 的，週末前要新截圖。

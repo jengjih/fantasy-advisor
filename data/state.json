@@ -87,7 +87,7 @@
       "saved_ts": "2026-12-14T23:06+08:00",
       "week_monday": "2026-12-14"
     },
-    "updated_at": "2026-12-14 23:06",
+    "updated_at": "2026-12-14 23:07",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -332,7 +332,15 @@
         ]
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-12-14",
+        "drop": "",
+        "add": "Cameron Johnson",
+        "title": "Harper（O）移進 IL → 空位簽 Cameron Johnson",
+        "note": "被簽走依序改：Daniel Gafford、Zach Edey。Harper 回來時放 Cam Johnson。"
+      }
+    ],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -428,7 +436,7 @@
       "saved_ts": "2026-12-14T23:06+08:00",
       "week_monday": "2026-12-14"
     },
-    "updated_at": "2026-12-14 23:06",
+    "updated_at": "2026-12-14 23:07",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -660,7 +668,13 @@
         ]
       }
     ],
-    "planned_adds": [],
+    "planned_adds": [
+      {
+        "day": "2026-12-20",
+        "drop": "Tre Jones",
+        "add": "Jaxson Hayes"
+      }
+    ],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",
