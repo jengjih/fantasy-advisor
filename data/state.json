@@ -87,7 +87,7 @@
       "saved_ts": "2026-12-14T23:06+08:00",
       "week_monday": "2026-12-14"
     },
-    "updated_at": "2026-12-14 23:07",
+    "updated_at": "2026-12-14 23:24",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -338,7 +338,7 @@
         "drop": "",
         "add": "Cameron Johnson",
         "title": "Harper（O）移進 IL → 空位簽 Cameron Johnson",
-        "note": "被簽走依序改：Daniel Gafford、Zach Edey。Harper 回來時放 Cam Johnson。"
+        "note": "CJ 剛好打美東週二、四、六（我們只有 3–4 人有賽的日子）。Harper 本週留 IL。被簽走改 Gafford。"
       }
     ],
     "keep": [
@@ -355,7 +355,14 @@
     "sit_first": [],
     "plan_only": false,
     "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）",
-    "bench_today": {}
+    "bench_today": {
+      "2026-12-16": [
+        "Kel'el Ware"
+      ],
+      "2026-12-18": [
+        "Kel'el Ware"
+      ]
+    }
   },
   "聯盟二": {
     "roster": [
@@ -436,7 +443,7 @@
       "saved_ts": "2026-12-14T23:06+08:00",
       "week_monday": "2026-12-14"
     },
-    "updated_at": "2026-12-14 23:07",
+    "updated_at": "2026-12-14 23:24",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -669,6 +676,12 @@
       }
     ],
     "planned_adds": [
+      {
+        "day": "2026-12-15",
+        "drop": "Danny Wolf",
+        "add": "Sam Merrill",
+        "note": "Wolf 打完美東週一再換。被簽走改 DeAndre Hunter。"
+      },
       {
         "day": "2026-12-20",
         "drop": "Tre Jones",

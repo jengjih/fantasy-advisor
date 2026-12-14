@@ -407,3 +407,4 @@
 - 第 7 週結算：懂球帝 6-5 贏宿敵尚恩；baek's 7-2 贏溜馬。
 - 懂球帝 vs 杜小帥（原 Sun，第 2 名）：不換約 37%（對手 Durant、Şengün、Embiid、AD、Siakam…很強）。Harper O（約 12/15 回）→ 進 IL、空位簽 Cameron Johnson 約 43%（備案 Gafford、Edey）。弱項 3PTM、FGM、FT%；強 BLK、ST。Brunson Q。
 - baek's vs 無慼（第 1 名）：約 54%。Pritchard O、Luka O（約 12/16）、IL 滿；平日不用 adds，週日 Tre Jones→Jaxson Hayes 58%。FA 名單是 12/12 的，週末前要新截圖。
+- 12/14 整週計劃（使用者：只要做一個動作？）：懂球帝 Harper 整週 IL＋CJ（打 ET 15/17/19 空檔）43%，其他串流試算都沒更好（放 Ware 換 CJ 41%、再加 Gafford 39%）；ET 16、18 Ware 坐。baek's 用平日 add：Wolf→Sam Merrill（ET 週一打完後）＋週日 Tre Jones→Hayes，49%→61%。Luka 約 ET 12/16 回，要排回先發。
