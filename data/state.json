@@ -1,93 +1,93 @@
 {
   "聯盟一": {
     "roster": [
-      "Brandin Podziemski",
+      "Derrick White",
       "Ayo Dosunmu",
       "Devin Booker",
-      "Christian Braun",
+      "Austin Reaves",
       "Bam Adebayo",
       "LeBron James",
-      "Victor Wembanyama",
-      "Kel'el Ware",
       "Wendell Carter Jr.",
-      "Dylan Harper",
+      "Kel'el Ware",
       "Jalen Brunson",
-      "Toumani Camara",
-      "Austin Reaves",
-      "Derrick White"
+      "Brandin Podziemski",
+      "Dylan Harper",
+      "Victor Wembanyama",
+      "Christian Braun",
+      "Toumani Camara"
     ],
     "il": [
       "Jalen Williams"
     ],
     "matchup": {
-      "week": 7,
-      "opponent": "尚恩·李文斯頓",
+      "week": 8,
+      "opponent": "杜小帥",
       "categories": [
         {
           "category": "FGM",
-          "mine": "402",
-          "opponent": "367"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "FG%",
-          "mine": ".477",
-          "opponent": ".495"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "FT%",
-          "mine": ".772",
-          "opponent": ".671"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "3PTM",
-          "mine": "112",
-          "opponent": "93"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "3PT%",
-          "mine": ".362",
-          "opponent": ".339"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "PTS",
-          "mine": "1095",
-          "opponent": "974"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "REB",
-          "mine": "312",
-          "opponent": "368"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "AST",
-          "mine": "214",
-          "opponent": "235"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "ST",
-          "mine": "52",
-          "opponent": "67"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "BLK",
-          "mine": "31",
-          "opponent": "38"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "TO",
-          "mine": "104",
-          "opponent": "135"
+          "mine": "0",
+          "opponent": "0"
         }
       ],
-      "adds_used": 3,
+      "adds_used": 0,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-14 00:27",
-      "saved_ts": "2026-12-14T00:27+08:00",
-      "week_monday": "2026-11-30"
+      "saved_at": "12-14 23:06",
+      "saved_ts": "2026-12-14T23:06+08:00",
+      "week_monday": "2026-12-14"
     },
-    "updated_at": "2026-12-14 00:27",
+    "updated_at": "2026-12-14 23:06",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -119,25 +119,27 @@
       "saved_ts": "2026-12-10T23:11+08:00"
     },
     "opponent_roster": {
-      "opponent": "尚恩·李文斯頓",
+      "opponent": "杜小帥",
       "roster": [
-        "Luka Dončić",
-        "Cade Cunningham",
-        "Tyler Herro",
-        "Deni Avdija",
-        "Domantas Sabonis",
-        "Ace Bailey",
-        "Rudy Gobert",
-        "Zion Williamson",
-        "Payton Pritchard",
-        "Onyeka Okongwu",
-        "Dyson Daniels",
-        "Mikal Bridges",
-        "Peyton Watson",
-        "Evan Mobley"
+        "Jamal Murray",
+        "Kevin Durant",
+        "Nickeil Alexander-Walker",
+        "AJ Dybantsa",
+        "Franz Wagner",
+        "Julian Champagnie",
+        "Alperen Şengün",
+        "Pascal Siakam",
+        "Damian Lillard",
+        "Immanuel Quickley",
+        "Ryan Rollins",
+        "Cameron Boozer",
+        "Joel Embiid",
+        "Norman Powell",
+        "Anthony Davis",
+        "Ja Morant"
       ],
-      "week_monday": "2026-11-30",
-      "saved_ts": "2026-11-30T18:39+08:00"
+      "week_monday": "2026-12-14",
+      "saved_ts": "2026-12-14T23:06+08:00"
     },
     "roster_log": [
       {
@@ -343,25 +345,25 @@
       "Ayo Dosunmu"
     ],
     "sit_first": [],
-    "plan_only": true,
+    "plan_only": false,
     "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）",
     "bench_today": {}
   },
   "聯盟二": {
     "roster": [
       "Ayo Dosunmu",
-      "Kyshawn George",
-      "Luka Dončić",
-      "Kelly Oubre Jr.",
-      "Saddiq Bey",
-      "Anthony Davis",
-      "Joel Embiid",
-      "Jabari Smith Jr.",
       "Nickeil Alexander-Walker",
-      "Devin Vassell",
-      "Payton Pritchard",
       "Tre Jones",
-      "Danny Wolf"
+      "Kyshawn George",
+      "Jabari Smith Jr.",
+      "Saddiq Bey",
+      "Joel Embiid",
+      "Danny Wolf",
+      "Anthony Davis",
+      "Payton Pritchard",
+      "Kelly Oubre Jr.",
+      "Devin Vassell",
+      "Luka Dončić"
     ],
     "il": [
       "Myles Turner",
@@ -369,64 +371,64 @@
       "Kon Knueppel"
     ],
     "matchup": {
-      "week": 7,
-      "opponent": "溜馬三劍客",
+      "week": 8,
+      "opponent": "無慼's Remarkable Team",
       "categories": [
         {
           "category": "FG%",
-          "mine": ".457",
-          "opponent": ".520"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "FT%",
-          "mine": ".831",
-          "opponent": ".822"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "3PTM",
-          "mine": "85",
-          "opponent": "93"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "PTS",
-          "mine": "760",
-          "opponent": "754"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "REB",
-          "mine": "240",
-          "opponent": "230"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "AST",
-          "mine": "166",
-          "opponent": "154"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "ST",
-          "mine": "57",
-          "opponent": "39"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "BLK",
-          "mine": "43",
-          "opponent": "32"
+          "mine": "0",
+          "opponent": "0"
         },
         {
           "category": "TO",
-          "mine": "80",
-          "opponent": "75"
+          "mine": "0",
+          "opponent": "0"
         }
       ],
-      "adds_used": 2,
+      "adds_used": 0,
       "opp_games_left": -1,
       "my_games_left": -1,
       "note": "",
-      "saved_at": "12-12 22:47",
-      "saved_ts": "2026-12-12T22:47+08:00",
-      "week_monday": "2026-11-30"
+      "saved_at": "12-14 23:06",
+      "saved_ts": "2026-12-14T23:06+08:00",
+      "week_monday": "2026-12-14"
     },
-    "updated_at": "2026-12-14 00:33",
+    "updated_at": "2026-12-14 23:06",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -459,24 +461,25 @@
       "saved_ts": "2026-12-10T23:11+08:00"
     },
     "opponent_roster": {
-      "opponent": "溜馬三劍客",
+      "opponent": "無慼's Remarkable Team",
       "roster": [
-        "Jared McCain",
-        "Trey Murphy III",
-        "Jaylen Wells",
-        "Kevin Durant",
-        "John Collins",
-        "Derik Queen",
-        "Alex Sarr",
-        "Onyeka Okongwu",
-        "Davion Mitchell",
-        "Pascal Siakam",
-        "Ty Jerome",
-        "Pelle Larsson",
-        "Ivica Zubac"
+        "Stephen Curry",
+        "VJ Edgecombe",
+        "Immanuel Quickley",
+        "Austin Reaves",
+        "Cameron Boozer",
+        "Duncan Robinson",
+        "Brook Lopez",
+        "Precious Achiuwa",
+        "Andrew Nembhard",
+        "Trae Young",
+        "Daniss Jenkins",
+        "Cedric Coward",
+        "Chet Holmgren",
+        "Kawhi Leonard"
       ],
-      "week_monday": "2026-11-30",
-      "saved_ts": "2026-11-30T18:39+08:00"
+      "week_monday": "2026-12-14",
+      "saved_ts": "2026-12-14T23:06+08:00"
     },
     "roster_log": [
       {
@@ -657,26 +660,15 @@
         ]
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-13",
-        "drop": "Jalen Suggs",
-        "add": "Danny Wolf",
-        "note": "被簽走依序改：DeAndre Hunter、Obi Toppin、Precious Achiuwa。Pritchard（O，私人原因）移板凳。"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",
       "DeMar DeRozan"
     ],
     "sit_first": [],
-    "plan_only": true,
+    "plan_only": false,
     "note": "11/7 DeRozan 移出 IL 前先放 Gillespie",
-    "bench_today": {
-      "2026-11-09": [
-        "Luka Dončić"
-      ]
-    }
+    "bench_today": {}
   }
 }
