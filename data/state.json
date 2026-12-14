@@ -339,6 +339,18 @@
         "add": "Cameron Johnson",
         "title": "Harper（O）移進 IL → 空位簽 Cameron Johnson",
         "note": "CJ 剛好打美東週二、四、六（我們只有 3–4 人有賽的日子）。Harper 本週留 IL。被簽走改 Gafford。"
+      },
+      {
+        "day": "2026-12-20",
+        "drop": "Cameron Johnson",
+        "add": "Devin Vassell",
+        "note": "被簽走改 Fred VanVleet。"
+      },
+      {
+        "day": "2026-12-20",
+        "drop": "Christian Braun",
+        "add": "Duncan Robinson",
+        "note": "被簽走改 Dillon Brooks。"
       }
     ],
     "keep": [
@@ -353,7 +365,7 @@
       "Ayo Dosunmu"
     ],
     "sit_first": [],
-    "plan_only": false,
+    "plan_only": true,
     "note": "11/4 交易：WCJ → Powell + Rollins，放 Diabaté（處理前不要動這兩人）",
     "bench_today": {
       "2026-12-16": [
@@ -694,7 +706,7 @@
       "DeMar DeRozan"
     ],
     "sit_first": [],
-    "plan_only": false,
+    "plan_only": true,
     "note": "11/7 DeRozan 移出 IL 前先放 Gillespie",
     "bench_today": {}
   }
