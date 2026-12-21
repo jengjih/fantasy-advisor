@@ -409,3 +409,4 @@
 - baek's vs 無慼（第 1 名）：約 54%。Pritchard O、Luka O（約 12/16）、IL 滿；平日不用 adds，週日 Tre Jones→Jaxson Hayes 58%。FA 名單是 12/12 的，週末前要新截圖。
 - 12/14 整週計劃（使用者：只要做一個動作？）：懂球帝 Harper 整週 IL＋CJ（打 ET 15/17/19 空檔）43%，其他串流試算都沒更好（放 Ware 換 CJ 41%、再加 Gafford 39%）；ET 16、18 Ware 坐。baek's 用平日 add：Wolf→Sam Merrill（ET 週一打完後）＋週日 Tre Jones→Hayes，49%→61%。Luka 約 ET 12/16 回，要排回先發。
 - 懂球帝週日（ET 12/20）再兩筆：CJ→Vassell、Braun→Duncan Robinson（兩人週日沒賽）→ 43%→54%。
+- 12/21 強力提案：Booker+Harper → Donovan Mitchell+Diabaté。長期值 Mitchell 19.8 > Booker 16.7、Diabaté 13.1 ≈ Harper 13.6；補 REB/BLK/FG%/ST，少一點 FT%。季末 3000 次：我平均第 2.9→2.4、冠軍 27→28%、贏尚恩 78→79%；強力 第 3.4→4.0。近況 Booker 🔥 32.8 分，Mitchell 26.6/2 抄，Harper 冷、常受傷。建議接受。
