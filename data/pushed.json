@@ -1,5 +1,4 @@
 {
- "alert|2026-11-30|聯盟一|Meleek Thomas 每日觀察，開打前確認": "2026-12-07",
  "2026-12-07|聯盟一|add|Meleek Thomas|LeBron James": "2026-12-08",
  "2026-12-07|聯盟二|add|Kelly Oubre Jr.|Johnny Beringer": "2026-12-08",
  "alert|2026-12-07|聯盟一|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-12-08",
@@ -49,5 +48,16 @@
  "2026-12-14|聯盟一|add|Cameron Johnson|Devin Vassell": "2026-12-20",
  "2026-12-14|聯盟一|add|Christian Braun|Duncan Robinson": "2026-12-20",
  "alert|2026-12-14|聯盟二|Luka Dončić 缺陣，ESPN 預估 12/21 回來": "2026-12-20",
- "alert|2026-12-14|聯盟二|Joel Embiid 每日觀察，開打前確認": "2026-12-21"
+ "alert|2026-12-14|聯盟二|Joel Embiid 每日觀察，開打前確認": "2026-12-21",
+ "2026-12-21|聯盟一|lineup": "2026-12-22",
+ "2026-12-21|聯盟二|add|Danny Wolf|Sam Merrill": "2026-12-22",
+ "2026-12-21|聯盟一|add|Cameron Johnson|Devin Vassell": "2026-12-22",
+ "2026-12-21|聯盟一|add||Cameron Johnson": "2026-12-22",
+ "2026-12-21|聯盟一|add|Christian Braun|Duncan Robinson": "2026-12-22",
+ "2026-12-21|聯盟二|add|Tre Jones|Jaxson Hayes": "2026-12-22",
+ "alert|2026-12-21|聯盟一|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-12-22",
+ "alert|2026-12-21|聯盟一|Jalen Brunson 缺陣，ESPN 預估 12/23 回來：可以移進 IL 空出位置": "2026-12-22",
+ "alert|2026-12-21|聯盟二|還沒有本週比分和對手陣容：傳 Matchup 和對手陣容截圖": "2026-12-22",
+ "alert|2026-12-21|聯盟二|Jabari Smith Jr. 每日觀察，開打前確認": "2026-12-22",
+ "alert|2026-12-21|聯盟二|Joel Embiid 缺陣，ESPN 預估 12/29 回來": "2026-12-22"
 }
