@@ -418,3 +418,4 @@
 - 強力交易已成交（Mitchell、Diabaté 進，Booker、Harper 出）；懂球帝另有 Brandon Ingram，Brooks（O）、Podziemski（O）、J. Williams 在 IL。
 - 1/2 台北 01:12：懂球帝 **11-0** 領先 Justin's（TO 66-67 最險）；baek's **7-2 領先宿敵伊古達拉**（輸 FG%、TO）。AD 已轉隊 GSW、KG O 進 IL。
 - 軍師可能改用 Muse，交接手冊 docs/軍師交接_Muse.md。
+- 1/2 整體評價：懂球帝本週約 100%（AST、TO 各五五波）；季末模擬（其他隊陣容是舊資料，偏樂觀）平均第 1.1、冠軍約 88%、贏尚恩 99%。baek's 本週約 100%（BLK 五五波）；季末第 1.8、冠軍約 50%（安國 38%）、贏伊古達拉 100%。隱憂：Ingram 🥶（近 5 場 13.2 分 36%）→ 下週串流位候選；Bam 🥶 15 分；Diabaté 7 分。🔥 Ware 19.6/12.8、Mitchell 27.8、Reaves 27、LeBron 9.5 板 9.2 助。規則：每次截圖都要整體評價（寫進 CLAUDE.md 第 9 條）。
