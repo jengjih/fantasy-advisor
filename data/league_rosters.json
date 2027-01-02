@@ -47,20 +47,22 @@
   "rosters": {
    "LeSunshine": [
     "Derrick White",
+    "Christian Braun",
+    "Jalen Brunson",
+    "Brandon Ingram",
+    "LeBron James",
+    "Moussa Diabaté",
+    "Wendell Carter Jr.",
+    "Victor Wembanyama",
+    "Kel'el Ware",
     "Ayo Dosunmu",
-    "Devin Booker",
     "Austin Reaves",
     "Bam Adebayo",
-    "LeBron James",
-    "Wendell Carter Jr.",
-    "Kel'el Ware",
-    "Jalen Brunson",
-    "Brandin Podziemski",
-    "Dylan Harper",
-    "Victor Wembanyama",
-    "Christian Braun",
+    "Donovan Mitchell",
     "Toumani Camara",
-    "Jalen Williams"
+    "Brandin Podziemski",
+    "Jalen Williams",
+    "Dillon Brooks"
    ],
    "永吉路懂球帝": [
     "De'Anthony Melton",
@@ -118,7 +120,6 @@
     "Jusuf Nurkić"
    ],
    "強力衝擊二連冠": [
-    "Donovan Mitchell",
     "Stephon Castle",
     "Shai Gilgeous-Alexander",
     "Desmond Bane",
@@ -131,7 +132,8 @@
     "Walker Kessler",
     "Jaylen Brown",
     "Davion Mitchell",
-    "Moussa Diabaté"
+    "Devin Booker",
+    "Dylan Harper"
    ],
    "Sun": [
     "Jamal Murray",
@@ -211,7 +213,7 @@
    "19": "桐生一馬"
   },
   "standings_note": "11/9 Yahoo（第 3 週結束；Sun 改名「傳奇lue教練」）",
-  "sim_from": "2026-12-21",
+  "sim_from": "2026-12-28",
   "fixed_results": {}
  },
  "聯盟二": {
@@ -281,21 +283,22 @@
   "week2_now": [],
   "rosters": {
    "LeSunshine": [
-    "Luka Dončić",
-    "Jabari Smith Jr.",
     "Payton Pritchard",
-    "Ayo Dosunmu",
-    "Nickeil Alexander-Walker",
-    "Kyshawn George",
-    "Saddiq Bey",
-    "DeMar DeRozan",
-    "Anthony Davis",
-    "Joel Embiid",
-    "Devin Vassell",
+    "Luka Dončić",
+    "Collin Gillespie",
     "Kelly Oubre Jr.",
-    "Kon Knueppel",
+    "Saddiq Bey",
+    "Devin Vassell",
+    "Jabari Smith Jr.",
+    "Aaron Gordon",
+    "Nickeil Alexander-Walker",
+    "Joel Embiid",
+    "Ayo Dosunmu",
     "LaMelo Ball",
-    "Myles Turner"
+    "Anthony Davis",
+    "Kyshawn George",
+    "Myles Turner",
+    "Kon Knueppel"
    ],
    "LALA好": [
     "Ja Morant",
@@ -501,7 +504,7 @@
    "20": "火箭發射"
   },
   "standings_note": "11/9 Yahoo（第 3 週結束）",
-  "sim_from": "2026-11-30",
+  "sim_from": "2026-12-28",
   "fixed_results": {}
  }
 }

@@ -89,7 +89,7 @@
       "saved_ts": "2027-01-02T13:13+08:00",
       "week_monday": "2026-12-28"
     },
-    "updated_at": "2027-01-02 13:13",
+    "updated_at": "2027-01-02 13:15",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -121,27 +121,28 @@
       "saved_ts": "2026-12-10T23:11+08:00"
     },
     "opponent_roster": {
-      "opponent": "杜小帥",
+      "opponent": "Justin's Ingenious Team",
       "roster": [
-        "Jamal Murray",
-        "Kevin Durant",
-        "Nickeil Alexander-Walker",
-        "AJ Dybantsa",
-        "Franz Wagner",
-        "Julian Champagnie",
-        "Alperen Şengün",
-        "Pascal Siakam",
-        "Damian Lillard",
-        "Immanuel Quickley",
-        "Ryan Rollins",
-        "Cameron Boozer",
-        "Joel Embiid",
-        "Norman Powell",
-        "Anthony Davis",
-        "Ja Morant"
+        "Fred VanVleet",
+        "Trae Young",
+        "Anthony Black",
+        "Jabari Smith Jr.",
+        "Jaime Jaquez Jr.",
+        "Evan Mobley",
+        "Day'Ron Sharpe",
+        "Ty Jerome",
+        "Naji Marshall",
+        "Giannis Antetokounmpo",
+        "Darius Acuff Jr.",
+        "Zach LaVine",
+        "Cedric Coward",
+        "Jayson Tatum",
+        "Josh Hart",
+        "Chet Holmgren",
+        "Jusuf Nurkić"
       ],
-      "week_monday": "2026-12-14",
-      "saved_ts": "2026-12-14T23:06+08:00"
+      "week_monday": "2026-12-28",
+      "saved_ts": "2027-01-02T13:15+08:00"
     },
     "roster_log": [
       {
@@ -437,7 +438,7 @@
       "saved_ts": "2027-01-02T13:13+08:00",
       "week_monday": "2026-12-28"
     },
-    "updated_at": "2027-01-02 13:13",
+    "updated_at": "2027-01-02 13:15",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -470,25 +471,24 @@
       "saved_ts": "2026-12-10T23:11+08:00"
     },
     "opponent_roster": {
-      "opponent": "無慼's Remarkable Team",
+      "opponent": "安卓·伊古達拉",
       "roster": [
-        "Stephen Curry",
-        "VJ Edgecombe",
-        "Immanuel Quickley",
-        "Austin Reaves",
-        "Cameron Boozer",
-        "Duncan Robinson",
-        "Brook Lopez",
-        "Precious Achiuwa",
-        "Andrew Nembhard",
-        "Trae Young",
-        "Daniss Jenkins",
-        "Cedric Coward",
-        "Chet Holmgren",
-        "Kawhi Leonard"
+        "Shai Gilgeous-Alexander",
+        "Cade Cunningham",
+        "Devin Vassell",
+        "Quentin Grimes",
+        "Jerami Grant",
+        "Tari Eason",
+        "Ryan Kalkbrenner",
+        "Isaiah Hartenstein",
+        "Reed Sheppard",
+        "Jakob Poeltl",
+        "Toumani Camara",
+        "Julian Champagnie",
+        "Jalen Duren"
       ],
-      "week_monday": "2026-12-14",
-      "saved_ts": "2026-12-14T23:06+08:00"
+      "week_monday": "2026-12-28",
+      "saved_ts": "2027-01-02T13:15+08:00"
     },
     "roster_log": [
       {
