@@ -2,92 +2,94 @@
   "聯盟一": {
     "roster": [
       "Derrick White",
+      "Christian Braun",
+      "Jalen Brunson",
+      "Brandon Ingram",
+      "LeBron James",
+      "Moussa Diabaté",
+      "Wendell Carter Jr.",
+      "Victor Wembanyama",
+      "Kel'el Ware",
       "Ayo Dosunmu",
-      "Devin Booker",
       "Austin Reaves",
       "Bam Adebayo",
-      "LeBron James",
-      "Wendell Carter Jr.",
-      "Kel'el Ware",
-      "Jalen Brunson",
-      "Brandin Podziemski",
-      "Dylan Harper",
-      "Victor Wembanyama",
-      "Christian Braun",
+      "Donovan Mitchell",
       "Toumani Camara"
     ],
     "il": [
-      "Jalen Williams"
+      "Brandin Podziemski",
+      "Jalen Williams",
+      "Dillon Brooks"
     ],
     "matchup": {
-      "week": 8,
-      "opponent": "杜小帥",
+      "week": 10,
+      "opponent": "Justin's Ingenious Team",
       "categories": [
         {
           "category": "FGM",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "216",
+          "opponent": "162"
         },
         {
           "category": "FG%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".474",
+          "opponent": ".438"
         },
         {
           "category": "FT%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".808",
+          "opponent": ".748"
         },
         {
           "category": "3PTM",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "64",
+          "opponent": "53"
         },
         {
           "category": "3PT%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".374",
+          "opponent": ".327"
         },
         {
           "category": "PTS",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "593",
+          "opponent": "481"
         },
         {
           "category": "REB",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "190",
+          "opponent": "148"
         },
         {
           "category": "AST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "131",
+          "opponent": "116"
         },
         {
           "category": "ST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "30",
+          "opponent": "22"
         },
         {
           "category": "BLK",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "31",
+          "opponent": "13"
         },
         {
           "category": "TO",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "66",
+          "opponent": "67"
         }
       ],
-      "adds_used": 0,
-      "opp_games_left": -1,
-      "my_games_left": -1,
+      "adds_used": -1,
+      "opp_games_left": 12,
+      "my_games_left": 12,
       "note": "",
-      "saved_at": "12-14 23:06",
-      "saved_ts": "2026-12-14T23:06+08:00",
-      "week_monday": "2026-12-14"
+      "saved_at": "01-02 13:13",
+      "saved_ts": "2027-01-02T13:13+08:00",
+      "week_monday": "2026-12-28"
     },
-    "updated_at": "2026-12-14 23:24",
+    "updated_at": "2027-01-02 13:13",
     "free_agents": {
       "names": [
         "Darius Garland",
@@ -332,27 +334,7 @@
         ]
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-14",
-        "drop": "",
-        "add": "Cameron Johnson",
-        "title": "Harper（O）移進 IL → 空位簽 Cameron Johnson",
-        "note": "CJ 剛好打美東週二、四、六（我們只有 3–4 人有賽的日子）。Harper 本週留 IL。被簽走改 Gafford。"
-      },
-      {
-        "day": "2026-12-20",
-        "drop": "Cameron Johnson",
-        "add": "Devin Vassell",
-        "note": "被簽走改 Fred VanVleet。"
-      },
-      {
-        "day": "2026-12-20",
-        "drop": "Christian Braun",
-        "add": "Duncan Robinson",
-        "note": "被簽走改 Dillon Brooks。"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Ayo Dosunmu",
       "Brandin Podziemski",
@@ -378,84 +360,84 @@
   },
   "聯盟二": {
     "roster": [
-      "Ayo Dosunmu",
-      "Nickeil Alexander-Walker",
-      "Tre Jones",
-      "Kyshawn George",
-      "Jabari Smith Jr.",
-      "Saddiq Bey",
-      "Joel Embiid",
-      "Danny Wolf",
-      "Anthony Davis",
       "Payton Pritchard",
+      "Luka Dončić",
+      "Collin Gillespie",
       "Kelly Oubre Jr.",
+      "Saddiq Bey",
       "Devin Vassell",
-      "Luka Dončić"
+      "Jabari Smith Jr.",
+      "Aaron Gordon",
+      "Nickeil Alexander-Walker",
+      "Joel Embiid",
+      "Ayo Dosunmu",
+      "LaMelo Ball",
+      "Anthony Davis"
     ],
     "il": [
+      "Kyshawn George",
       "Myles Turner",
-      "LaMelo Ball",
       "Kon Knueppel"
     ],
     "matchup": {
-      "week": 8,
-      "opponent": "無慼's Remarkable Team",
+      "week": 10,
+      "opponent": "安卓·伊古達拉",
       "categories": [
         {
           "category": "FG%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".463",
+          "opponent": ".489"
         },
         {
           "category": "FT%",
-          "mine": "0",
-          "opponent": "0"
+          "mine": ".850",
+          "opponent": ".783"
         },
         {
           "category": "3PTM",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "79",
+          "opponent": "34"
         },
         {
           "category": "PTS",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "532",
+          "opponent": "292"
         },
         {
           "category": "REB",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "133",
+          "opponent": "97"
         },
         {
           "category": "AST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "103",
+          "opponent": "83"
         },
         {
           "category": "ST",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "31",
+          "opponent": "23"
         },
         {
           "category": "BLK",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "14",
+          "opponent": "11"
         },
         {
           "category": "TO",
-          "mine": "0",
-          "opponent": "0"
+          "mine": "42",
+          "opponent": "28"
         }
       ],
-      "adds_used": 0,
-      "opp_games_left": -1,
-      "my_games_left": -1,
+      "adds_used": 2,
+      "opp_games_left": 13,
+      "my_games_left": 10,
       "note": "",
-      "saved_at": "12-14 23:06",
-      "saved_ts": "2026-12-14T23:06+08:00",
-      "week_monday": "2026-12-14"
+      "saved_at": "01-02 13:13",
+      "saved_ts": "2027-01-02T13:13+08:00",
+      "week_monday": "2026-12-28"
     },
-    "updated_at": "2026-12-14 23:24",
+    "updated_at": "2027-01-02 13:13",
     "free_agents": {
       "names": [
         "DeAndre Hunter",
@@ -687,19 +669,7 @@
         ]
       }
     ],
-    "planned_adds": [
-      {
-        "day": "2026-12-15",
-        "drop": "Danny Wolf",
-        "add": "Sam Merrill",
-        "note": "Wolf 打完美東週一再換。被簽走改 DeAndre Hunter。"
-      },
-      {
-        "day": "2026-12-20",
-        "drop": "Tre Jones",
-        "add": "Jaxson Hayes"
-      }
-    ],
+    "planned_adds": [],
     "keep": [
       "Kyshawn George",
       "Saddiq Bey",

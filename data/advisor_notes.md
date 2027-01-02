@@ -413,3 +413,8 @@
 - 12/21 交易 1 萬次（含第 8 週 8-3、最新戰績、杜小帥加 Eason）：不交易 第2.75/冠25.5%/贏尚恩83%；交易 2.33/25.9%/84.5%；串流 1.99/45.3%/95.3%；交易＋串流 1.82/45.9%/95.0%。結論：交易小幅正面（主要是名次、勝率），冠軍關鍵在每週串滿。建議接受。
 - 12/21 交易詳細分析：比項淨變化（z）REB +2.9、BLK +2.1、ST +2.1、FG% +1.3、3PT% +1.1；FT% −2.0、PTS −1.5、FGM −1.4、AST −1.1。排名 Mitchell 14 vs Booker 36、Diabaté 110 vs Harper 92。季後賽 3 週場次 Mitchell 9（CLE）< Booker 12（PHX），Diabaté 11 = Harper 11 → 季後賽少 3 場（已含在 1 萬次模擬）。Harper：本季 fantasy 第 92、22 場、髖／腳踝兩次傷停、近 5 場三分 2/19；11/8 我也曾提議拿他換 Siakam。
 - 12/22 使用者要轉用 Muse 當軍師（Yahoo API 申請不到）→ 寫交接手冊 docs/軍師交接_Muse.md。提醒：baek's LaMelo 已在打球卻在 IL，建議放 Wolf、Embiid（O）進 IL、LaMelo 出 IL。
+
+## 第 10 週（12/28–1/3）
+- 強力交易已成交（Mitchell、Diabaté 進，Booker、Harper 出）；懂球帝另有 Brandon Ingram，Brooks（O）、Podziemski（O）、J. Williams 在 IL。
+- 1/2 台北 01:12：懂球帝 **11-0** 領先 Justin's（TO 66-67 最險）；baek's **7-2 領先宿敵伊古達拉**（輸 FG%、TO）。AD 已轉隊 GSW、KG O 進 IL。
+- 軍師可能改用 Muse，交接手冊 docs/軍師交接_Muse.md。
